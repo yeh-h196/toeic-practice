@@ -1,0 +1,350 @@
+{
+ "day": 33,
+ "date": "2026-11-30",
+ "title": "TOEIC 每日練習 Day 33（2026-11-30）",
+ "summary": "最新成績仍是 Day 15 的 15/25，Day 16 之後還沒收到交卷。今天加強：keep／find／consider + 受詞 + 形容詞（privacy 名詞陷阱、too + 形容詞 + to V）、因果連接詞 so，以及閱讀、聽力的「時間與數字干擾」。另外複習 if 子句配 will／would、Despite／Although、comply with、whose、in charge of、at + 時刻。聽力今天是 Part 3 兩人對話。做完按「交卷」就會自動回傳成績",
+ "sections": [
+  {
+   "kind": "p5",
+   "heading": "Part 5 文法與字彙（建議 11 分鐘）",
+   "tip": "keep／find／consider + 受詞 + 空格：描述受詞用形容詞（extremely 後面也是形容詞）；too + 形容詞 + to V 表示「太……而不能」。假設語氣先看主要子句：will 配 if 現在式，would 配 if 過去式（be 動詞用 were）。Although 接句子，Despite 接名詞。時刻用 at。前因後果用 so。",
+   "qs": [
+    {
+     "n": 1,
+     "stem": "If the weather ------- clear tomorrow, the outdoor seminar will take place as planned.",
+     "opts": [
+      "stay",
+      "stays",
+      "stayed",
+      "would stay"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 主要子句 will take place ＝ 真實可能發生。2. if 子句用現在式，the weather 單數用 stays。3. 選 B。"
+    },
+    {
+     "n": 2,
+     "stem": "If our office ------- closer to the station, more staff would walk to work.",
+     "opts": [
+      "is",
+      "were",
+      "will be",
+      "has been"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 主要子句 would walk ＝ 與現在事實相反（其實離車站不近）。2. if 子句用過去式，be 動詞用 were。3. 選 B。"
+    },
+    {
+     "n": 3,
+     "stem": "Please keep your personal information ------- when using public computers.",
+     "opts": [
+      "private",
+      "privately",
+      "privacy",
+      "privatize"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. keep + 受詞（your personal information）+ 空格，描述資料的狀態。2. 狀態用形容詞 private。3. 選 A。privacy 是名詞，privately 是副詞，都是陷阱。"
+    },
+    {
+     "n": 4,
+     "stem": "Many visitors found the museum's new audio guide extremely -------.",
+     "opts": [
+      "help",
+      "helpful",
+      "helpfully",
+      "helping"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. find + 受詞 + extremely + 空格。2. extremely 是副詞，後面接形容詞 helpful。3. 選 B。"
+    },
+    {
+     "n": 5,
+     "stem": "The committee considered the deadline ------- short to finish the survey.",
+     "opts": [
+      "very",
+      "too",
+      "so",
+      "much"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 句型 too + 形容詞 + to V ＝ 太……而不能……。2. 後面有 to finish，選 too。3. very／so 不能直接接 to V。"
+    },
+    {
+     "n": 6,
+     "stem": "------- the late start, the workshop finished on schedule.",
+     "opts": [
+      "Although",
+      "Despite",
+      "Even if",
+      "Since"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. the late start 是名詞片語，沒有動詞。2. 讓步接名詞用 Despite。3. 選 B。"
+    },
+    {
+     "n": 7,
+     "stem": "------- sales were lower in October, the company still reached its yearly goal.",
+     "opts": [
+      "Despite",
+      "In spite of",
+      "Although",
+      "Due to"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 空格後有主詞 sales＋動詞 were，是句子。2. 讓步接句子用 Although。3. 選 C。Due to 是「由於」，方向也不對。"
+    },
+    {
+     "n": 8,
+     "stem": "Visitors must comply ------- all safety rules inside the factory.",
+     "opts": [
+      "with",
+      "to",
+      "by",
+      "on"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：comply with ＝ 遵守。看到 comply 直接選 with。"
+    },
+    {
+     "n": 9,
+     "stem": "The award was given to Ms. Patel, ------- team designed the new logo.",
+     "opts": [
+      "who",
+      "whose",
+      "which",
+      "whom"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 空格後先出現名詞 team，再接動詞 designed。2. 「Patel 女士『的』團隊」。3. 選 whose。"
+    },
+    {
+     "n": 10,
+     "stem": "Ms. Chen is in charge ------- the year-end inventory.",
+     "opts": [
+      "for",
+      "of",
+      "with",
+      "to"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. be in charge of ＝ 負責。2. 選 B。對照：be responsible for 用 for，別混。"
+    },
+    {
+     "n": 11,
+     "stem": "The training session will begin ------- 1:30 P.M. in Room 5.",
+     "opts": [
+      "on",
+      "in",
+      "at",
+      "by"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 時刻用 at；日期用 on；月份、年份用 in。2. 1:30 P.M. 是時刻，選 C。"
+    },
+    {
+     "n": 12,
+     "stem": "The printer was out of ink, ------- Mr. Davis sent the file to the copy shop.",
+     "opts": [
+      "but",
+      "so",
+      "because",
+      "unless"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 前句是原因（沒墨水），後句是結果（送去影印店）。2. 表結果用 so。3. 選 B。because 方向相反。"
+    }
+   ]
+  },
+  {
+   "kind": "p7",
+   "heading": "Part 7 短篇閱讀（建議 9 分鐘）",
+   "tip": "先讀題目、圈關鍵字（mainly about、When、What can、NOT），再回原文找那一句。from…through 是停用期間，return 才是恢復；房號和電話號碼都是干擾；instead of 前面是替代方案。",
+   "passage": [
+    "Notice",
+    "Harbor City Library — Elevator Maintenance",
+    "The main elevator at Harbor City Library will be out of service from Tuesday, December 8, through Thursday, December 10. Regular service will return on Friday, December 11.",
+    "During this time, visitors who need assistance can use the service elevator next to the information desk instead of the main elevator. Staff will be happy to help at no cost.",
+    "For more information, call the front desk at 555-0198 or visit Room 102 on the first floor."
+   ],
+   "qs": [
+    {
+     "n": 13,
+     "stem": "What is the notice mainly about?",
+     "opts": [
+      "A temporary elevator closure",
+      "A new library card",
+      "Longer opening hours",
+      "A book sale"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 主旨看標題和第一句：elevator … out of service。2. 選 A。"
+    },
+    {
+     "n": 14,
+     "stem": "When will the main elevator work normally again?",
+     "opts": [
+      "December 8",
+      "December 10",
+      "December 11",
+      "December 12"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. Regular service will return on Friday, December 11。2. A 是停用開始日；B 是 through 的最後一天，都是時間干擾。3. 選 C。"
+    },
+    {
+     "n": 15,
+     "stem": "What can visitors who need help use?",
+     "opts": [
+      "The stairs only",
+      "The service elevator",
+      "Room 102",
+      "The main entrance"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. can use the service elevator … instead of the main elevator。2. instead of 前面是替代方案。3. 選 B。Room 102 是詢問地點，干擾。"
+    },
+    {
+     "n": 16,
+     "stem": "What is NOT mentioned in the notice?",
+     "opts": [
+      "Staff will help for free.",
+      "The front desk phone number",
+      "Where Room 102 is",
+      "A fee for using the service elevator"
+     ],
+     "ans": 3,
+     "exp": "判斷步驟：1. NOT 題逐一核對。2. at no cost（＝ free）、555-0198、Room 102 on the first floor 都有。3. 沒提收費，選 D。"
+    }
+   ]
+  },
+  {
+   "kind": "part2",
+   "heading": "Part 2 聽力應答（建議 6 分鐘）",
+   "tip": "先聽清楚第一個字（Why don't you／or／Where／Haven't／Who／How often）。建議句不選 Because；A or B 問句和 Wh 問句不選 Yes。重複的字和發音相近的字（dinner／diner、find／fine、report／airport）通常是陷阱。",
+   "qs": [
+    {
+     "n": 17,
+     "stem": "Why don't you join us for dinner after work?",
+     "opts": [
+      "Because I was busy.",
+      "Sure, I'd love to.",
+      "The diner is closed."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. Why don't you…? ＝ 邀請／建議。2. B 接受邀請。3. A 是 Because 陷阱；C 用 dinner／diner 發音相近。",
+     "audio": "d33_17.mp3"
+    },
+    {
+     "n": 18,
+     "stem": "Should we meet on Wednesday or Thursday?",
+     "opts": [
+      "Yes, we should.",
+      "Thursday works better for me.",
+      "I met him on Monday."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. A or B 選擇疑問句，先刪 Yes。2. B 選 Thursday。3. C 用 meet／met 相近字。",
+     "audio": "d33_18.mp3"
+    },
+    {
+     "n": 19,
+     "stem": "Where can I find the conference schedule?",
+     "opts": [
+      "It's posted on the website.",
+      "At three o'clock.",
+      "He's a fine speaker."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Where 問地點。2. A 回答「在網站上」。3. B 回答時間；C 用 find／fine 發音相近。",
+     "audio": "d33_19.mp3"
+    },
+    {
+     "n": 20,
+     "stem": "Haven't you finished the sales report yet?",
+     "opts": [
+      "I'll be done in ten minutes.",
+      "The sale ends today.",
+      "Yes, it's a new airport."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 把 not 拿掉：Have you finished the report?。2. A「再十分鐘」間接回答。3. B 用 sales／sale 重複；C 用 report／airport 相近音。",
+     "audio": "d33_20.mp3"
+    },
+    {
+     "n": 21,
+     "stem": "Who's going to pick up the clients from the hotel?",
+     "opts": [
+      "Yes, at noon.",
+      "Mr. Brown offered to do it.",
+      "It's a nice hotel."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. Who 問人。2. B 回答人（Brown 先生）。3. A 是 Yes 陷阱；C 重複 hotel。",
+     "audio": "d33_21.mp3"
+    },
+    {
+     "n": 22,
+     "stem": "How often do you check your e-mail?",
+     "opts": [
+      "Every hour or so.",
+      "About ten messages.",
+      "Check the box, please."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. How often 問頻率。2. A「大約每小時」。3. B 回答數量；C 重複 check。",
+     "audio": "d33_22.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "heading": "Part 3 兩人對話（建議 4 分鐘）",
+   "tip": "播放前先讀三題，圈出 discussing、What time、do next。對話裡會出現 11 點、2 點、4:30 好幾個時間，問的是「客戶到達」那一個；next 題聽最後一句，book ＝ reserve。",
+   "audio": "d33_S.mp3",
+   "script": [
+    "W: Hi, Tom. Did you see the e-mail about the client visit? It's been moved from Tuesday to Wednesday.",
+    "M: I did. But I have a training session on Wednesday morning until eleven.",
+    "W: That's fine. The clients won't arrive until two in the afternoon, and the meeting ends at four thirty.",
+    "M: Great. Then I'll book the large meeting room and order some coffee."
+   ],
+   "qs": [
+    {
+     "n": 23,
+     "stem": "What are the speakers mainly discussing?",
+     "opts": [
+      "A changed client visit",
+      "A new training program",
+      "A coffee order mistake",
+      "A job interview"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 主旨聽開頭：the client visit … moved from Tuesday to Wednesday。2. 選 A。"
+    },
+    {
+     "n": 24,
+     "stem": "What time will the clients arrive?",
+     "opts": [
+      "At 11:00 A.M.",
+      "At 2:00 P.M.",
+      "At 4:30 P.M.",
+      "At 10:00 A.M."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. The clients won't arrive until two in the afternoon。2. 11 點是男子訓練結束時間；4:30 是會議結束時間，都是時間干擾。3. 選 B。"
+    },
+    {
+     "n": 25,
+     "stem": "What will the man do next?",
+     "opts": [
+      "Cancel his training",
+      "Reserve a room",
+      "Call the clients",
+      "Send an e-mail"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 最後一句：I'll book the large meeting room。2. book ＝ reserve（換句話說）。3. 選 B。"
+    }
+   ]
+  }
+ ]
+}
