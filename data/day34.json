@@ -1,0 +1,350 @@
+{
+ "day": 34,
+ "date": "2026-12-01",
+ "title": "TOEIC 每日練習 Day 34（2026-12-01）",
+ "summary": "最新成績仍是 Day 15 的 15/25，Day 16 之後還沒收到交卷。今天新加：情緒形容詞 -ed／-ing（surprised／surprising）、期限 by 與持續 until、either…or 配對。另外複習 make／find + 受詞 + 形容詞、if 子句配 will／would、Despite／Although、comply with、whose、be responsible for，以及閱讀、聽力的「時間與數字干擾」。聽力今天是 Part 4 電話留言。做完按「交卷」就會自動回傳成績",
+ "sections": [
+  {
+   "kind": "p5",
+   "heading": "Part 5 文法與字彙（建議 11 分鐘）",
+   "tip": "人「感到」用 -ed，事物「令人」用 -ing。make／find + 受詞 + 空格用形容詞；冠詞＋very＋空格＋名詞也用形容詞。繳交期限用 by，持續到用 until。either 配 or、both 配 and、neither 配 nor。假設語氣先看主要子句：will 配現在式，would 配過去式。Although 接句子，Despite 接名詞。",
+   "qs": [
+    {
+     "n": 1,
+     "stem": "If the shipment ------- before noon, we will deliver it to the client today.",
+     "opts": [
+      "arrive",
+      "arrives",
+      "arrived",
+      "would arrive"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 主要子句 will deliver ＝ 真實可能發生。2. if 子句用現在式，the shipment 單數用 arrives。3. 選 B。"
+    },
+    {
+     "n": 2,
+     "stem": "If I ------- more time, I would join the weekend training course.",
+     "opts": [
+      "have",
+      "had",
+      "will have",
+      "having"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 主要子句 would join ＝ 與現在事實相反（其實沒時間）。2. if 子句用過去式 had。3. 選 B。"
+    },
+    {
+     "n": 3,
+     "stem": "The new filing system makes it ------- to find old contracts.",
+     "opts": [
+      "easy",
+      "easily",
+      "ease",
+      "easiness"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. make + it（受詞）+ 空格 + to V，描述受詞的狀態。2. 狀態用形容詞 easy。3. 選 A。easily 是副詞、ease 是名詞，都是陷阱。"
+    },
+    {
+     "n": 4,
+     "stem": "Several employees were ------- by the results of the customer survey.",
+     "opts": [
+      "surprise",
+      "surprising",
+      "surprised",
+      "surprisingly"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 主詞是人（employees），人「感到」驚訝用 -ed。2. 事物「令人」驚訝才用 -ing（The results were surprising）。3. 選 C。"
+    },
+    {
+     "n": 5,
+     "stem": "The manager gave a very ------- presentation about next year's budget.",
+     "opts": [
+      "inform",
+      "information",
+      "informative",
+      "informatively"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. a very ------- presentation：冠詞＋副詞 very＋空格＋名詞。2. 修飾名詞用形容詞 informative。3. 選 C。information 是名詞陷阱。"
+    },
+    {
+     "n": 6,
+     "stem": "------- the heavy rain, the outdoor concert was not canceled.",
+     "opts": [
+      "Although",
+      "Despite",
+      "Because",
+      "Unless"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. the heavy rain 是名詞片語，沒有動詞。2. 讓步接名詞用 Despite。3. 選 B。"
+    },
+    {
+     "n": 7,
+     "stem": "------- the hotel was fully booked, the staff found a room for Mr. Lee.",
+     "opts": [
+      "Despite",
+      "In spite of",
+      "Although",
+      "Because of"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 空格後有主詞 the hotel＋動詞 was，是完整句子。2. 讓步接句子用 Although。3. 選 C。"
+    },
+    {
+     "n": 8,
+     "stem": "All drivers must comply ------- the new parking regulations.",
+     "opts": [
+      "to",
+      "with",
+      "for",
+      "at"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：comply with ＝ 遵守。看到 comply 直接選 with。"
+    },
+    {
+     "n": 9,
+     "stem": "We contacted the supplier ------- products arrived damaged last week.",
+     "opts": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 空格後先出現名詞 products，再接動詞 arrived。2. 「供應商『的』產品」。3. 選 whose。"
+    },
+    {
+     "n": 10,
+     "stem": "Mr. Ortiz is responsible ------- training all new sales staff.",
+     "opts": [
+      "of",
+      "for",
+      "in",
+      "with"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. be responsible for ＝ 負責。2. 選 B。對照：be in charge of 用 of，別混。"
+    },
+    {
+     "n": 11,
+     "stem": "Please submit your travel report ------- Friday, December 4.",
+     "opts": [
+      "at",
+      "in",
+      "by",
+      "until"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. submit（繳交）是一次完成的動作，期限用 by ＝ 在……之前。2. until 是「持續到」，搭配 stay、wait 等持續動作。3. 選 C。"
+    },
+    {
+     "n": 12,
+     "stem": "The café will offer ------- free coffee or a discount on pastries this week.",
+     "opts": [
+      "both",
+      "either",
+      "neither",
+      "whether"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 看後面的連接詞：or。2. either A or B ＝ A 或 B 擇一。3. both 配 and，neither 配 nor。4. 選 B。"
+    }
+   ]
+  },
+  {
+   "kind": "p7",
+   "heading": "Part 7 短篇閱讀（建議 9 分鐘）",
+   "tip": "先讀題目、圈關鍵字（main purpose、When…again、by December 4、suggested），再回原文找那一句。from…through 是關閉期間，reopen 才是恢復；文中有四個日期，看清楚題目問哪一個。instead 指替代方案。",
+   "passage": [
+    "E-mail",
+    "To: All Staff  From: Linda Park, Office Manager  Subject: Kitchen Renovation",
+    "The staff kitchen on the third floor will be closed from Monday, December 7, through Wednesday, December 9, while new cabinets and a larger refrigerator are installed. The kitchen will reopen on Thursday, December 10.",
+    "During the renovation, please use the small break room on the fifth floor instead. Free coffee and tea will be provided there.",
+    "If you have food stored in the refrigerator, please remove it by 5 P.M. on Friday, December 4. Anything left after that time will be thrown away. Questions can be sent to me at extension 427."
+   ],
+   "qs": [
+    {
+     "n": 13,
+     "stem": "What is the main purpose of the e-mail?",
+     "opts": [
+      "To announce a kitchen closure",
+      "To introduce a new manager",
+      "To invite staff to a party",
+      "To order new furniture"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 主旨看 Subject 和第一句：kitchen … will be closed。2. 選 A。"
+    },
+    {
+     "n": 14,
+     "stem": "When can employees use the third-floor kitchen again?",
+     "opts": [
+      "December 4",
+      "December 7",
+      "December 9",
+      "December 10"
+     ],
+     "ans": 3,
+     "exp": "判斷步驟：1. The kitchen will reopen on Thursday, December 10。2. 12/7 是關閉開始日，12/9 是 through 的最後一天，12/4 是清冰箱期限，都是時間干擾。3. 選 D。"
+    },
+    {
+     "n": 15,
+     "stem": "What are employees asked to do by December 4?",
+     "opts": [
+      "Move to the fifth floor",
+      "Take their food out of the refrigerator",
+      "Call extension 427",
+      "Buy coffee and tea"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 找 by … December 4 那一句：please remove it（food）by 5 P.M. on Friday, December 4。2. remove food ＝ take food out（換句話說）。3. 選 B。"
+    },
+    {
+     "n": 16,
+     "stem": "What is suggested about the fifth-floor break room?",
+     "opts": [
+      "It will be closed too.",
+      "It is larger than the kitchen.",
+      "Drinks will be available there for free.",
+      "It needs a new refrigerator."
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. use the small break room on the fifth floor instead. Free coffee and tea will be provided there。2. coffee and tea ＝ drinks；free ＝ for free。3. 選 C。B 和原文 small 相反。"
+    }
+   ]
+  },
+  {
+   "kind": "part2",
+   "heading": "Part 2 聽力應答（建議 6 分鐘）",
+   "tip": "先聽清楚第一個字（Why don't we／or／When／Didn't／Who／How long）。建議句不選 Because；A or B 問句和 Wh 問句不選 Yes。重複的字和發音相近的字（taxi／tax、printer／painter、receipts／received）通常是陷阱。",
+   "qs": [
+    {
+     "n": 17,
+     "stem": "Why don't we take a taxi to the airport?",
+     "opts": [
+      "Because it was late.",
+      "Good idea, I'll call one now.",
+      "The tax form is ready."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. Why don't we…? ＝ 建議。2. B 接受建議。3. A 是 Because 陷阱；C 用 taxi／tax 發音相近。",
+     "audio": "d34_17.mp3"
+    },
+    {
+     "n": 18,
+     "stem": "Would you like the report printed or sent by e-mail?",
+     "opts": [
+      "Yes, I would.",
+      "E-mail is fine, thanks.",
+      "He sent it yesterday."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. A or B 選擇疑問句，先刪 Yes。2. B 選 e-mail。3. C 用 sent 重複字。",
+     "audio": "d34_18.mp3"
+    },
+    {
+     "n": 19,
+     "stem": "When does the new manager start?",
+     "opts": [
+      "Next Monday, I heard.",
+      "In the main office.",
+      "Yes, she's very smart."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. When 問時間。2. A 回答「下週一」。3. B 回答地點；C 是 Yes 陷阱，還用 start／smart 相近音。",
+     "audio": "d34_19.mp3"
+    },
+    {
+     "n": 20,
+     "stem": "Didn't you order more paper for the printer?",
+     "opts": [
+      "It's already in the supply room.",
+      "The order of the files.",
+      "A new painter."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 把 not 拿掉：Did you order more paper?。2. A「已經在備品室了」間接回答。3. B 用 order 一字多義（順序）；C 用 printer／painter 相近音。",
+     "audio": "d34_20.mp3"
+    },
+    {
+     "n": 21,
+     "stem": "Who should I give these receipts to?",
+     "opts": [
+      "Yes, I received them.",
+      "Leave them with Ms. Kim.",
+      "About twenty dollars."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. Who 問人。2. B 回答人（Kim 小姐）。3. A 是 Yes 陷阱，receipts／received 相近；C 回答金額。",
+     "audio": "d34_21.mp3"
+    },
+    {
+     "n": 22,
+     "stem": "How long will the repairs take?",
+     "opts": [
+      "About two days.",
+      "At the repair shop.",
+      "It's too long."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. How long 問多久。2. A「大約兩天」。3. B 回答地點、重複 repair；C 重複 long，意思不對。",
+     "audio": "d34_22.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "heading": "Part 4 電話留言（建議 4 分鐘）",
+   "tip": "播放前先讀三題，圈出 Why calling、new appointment、not convenient。留言裡有星期四 10 點、星期五 1:30、下午 5 點三個時間，問的是「新的」預約；call back ＝ return the call。",
+   "audio": "d34_S.mp3",
+   "script": [
+    "W: Hello, this message is for Mr. David Chen. This is Karen from Bright Dental Clinic, calling about your appointment.",
+    "W: Your check-up was scheduled for Thursday at ten A.M., but unfortunately, the dentist will be away at a conference that day.",
+    "W: We can see you on Friday at one thirty P.M. instead. If that time works for you, you don't need to do anything.",
+    "W: If not, please call us back at 555-0142 before five P.M. tomorrow. Thank you."
+   ],
+   "qs": [
+    {
+     "n": 23,
+     "stem": "Why is the speaker calling?",
+     "opts": [
+      "To change an appointment",
+      "To advertise a new clinic",
+      "To ask for a payment",
+      "To invite a dentist to a conference"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 目的聽開頭與第二句：calling about your appointment … the dentist will be away。2. 選 A。"
+    },
+    {
+     "n": 24,
+     "stem": "When is the new appointment?",
+     "opts": [
+      "Thursday at 10 A.M.",
+      "Friday at 1:30 P.M.",
+      "Friday at 10 A.M.",
+      "Tomorrow at 5 P.M."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. We can see you on Friday at one thirty P.M. instead。2. 星期四 10 點是原本時間；5 點是回電期限，都是時間干擾。3. 選 B。"
+    },
+    {
+     "n": 25,
+     "stem": "What should the listener do if the new time is not convenient?",
+     "opts": [
+      "Visit the clinic",
+      "Send an e-mail",
+      "Return the call",
+      "Do nothing"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. If not, please call us back。2. call back ＝ return the call（換句話說）。3. D 是「時間可以」時的情況，陷阱。4. 選 C。"
+    }
+   ]
+  }
+ ]
+}
