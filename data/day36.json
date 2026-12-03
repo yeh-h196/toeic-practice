@@ -1,0 +1,347 @@
+{
+ "day": 36,
+ "date": "2026-12-03",
+ "title": "TOEIC 每日練習 Day 36（2026-12-03）",
+ "summary": "最新成績仍是 Day 15 的 15/25，Day 16 之後還沒收到交卷。今天新加：假設語氣 If I were、neither…nor、prior to + V-ing、-ing 情緒形容詞（surprising）。另外複習 if 子句配 will、by／until、much + 比較級、as soon as 用現在式、Despite／Although、whose、be responsible for、so 表結果，以及閱讀、聽力的「時間干擾」和 instead of 陷阱。聽力今天是 Part 4 電話留言。做完按「交卷」就會自動回傳成績",
+ "sections": [
+  {
+   "kind": "p5",
+   "heading": "Part 5 文法與字彙（建議 11 分鐘）",
+   "tip": "假設與現在事實相反，be 動詞用 were。事物讓人有感覺用 -ing，人感到用 -ed。一次完成的期限用 by，持續到某時用 until。neither 配 nor。比較級前用 much。prior to、despite 是介系詞，後面接名詞或 V-ing。",
+   "qs": [
+    {
+     "n": 1,
+     "stem": "If the shipment ------- late again, we will look for a new supplier.",
+     "opts": [
+      "arrive",
+      "arrives",
+      "arrived",
+      "would arrive"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 主要子句 will look ＝ 真實可能發生。2. if 子句用現在式，the shipment 單數用 arrives。3. 選 B。"
+    },
+    {
+     "n": 2,
+     "stem": "If I ------- you, I would accept the job offer.",
+     "opts": [
+      "am",
+      "was",
+      "were",
+      "will be"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 主要子句 would accept ＝ 與現在事實相反（我不是你）。2. 假設語氣 be 動詞一律用 were。3. 選 C。"
+    },
+    {
+     "n": 3,
+     "stem": "The results of the survey were very -------.",
+     "opts": [
+      "surprise",
+      "surprising",
+      "surprised",
+      "surprisingly"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 主詞是「結果」（事物），事物讓人驚訝用 -ing。2. 人感到驚訝才用 surprised。3. 選 B。"
+    },
+    {
+     "n": 4,
+     "stem": "Please submit your travel expenses ------- the end of this month.",
+     "opts": [
+      "until",
+      "by",
+      "since",
+      "during"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. submit（繳交）是一次完成的動作，要表達「最晚在……之前」用 by。2. until 用在持續到某時的動作（stay、wait）。3. 選 B。"
+    },
+    {
+     "n": 5,
+     "stem": "------- Ms. Lee nor Mr. Chen will attend the conference.",
+     "opts": [
+      "Either",
+      "Both",
+      "Neither",
+      "Not only"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 看到後面的 nor。2. neither A nor B ＝ 兩者都不。3. either 配 or、both 配 and、not only 配 but also。4. 選 C。"
+    },
+    {
+     "n": 6,
+     "stem": "This year's sales are ------- higher than last year's.",
+     "opts": [
+      "very",
+      "much",
+      "many",
+      "most"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. higher 是比較級。2. 修飾比較級用 much／far／even。3. very 不修飾比較級。4. 選 B。"
+    },
+    {
+     "n": 7,
+     "stem": "I will send you the file as soon as I ------- back to the office.",
+     "opts": [
+      "get",
+      "will get",
+      "got",
+      "getting"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. as soon as 是時間子句。2. 時間子句用現在式代替未來式。3. 主詞 I 用 get。4. 選 A。"
+    },
+    {
+     "n": 8,
+     "stem": "------- the heavy rain, the outdoor concert was not canceled.",
+     "opts": [
+      "Although",
+      "Despite",
+      "Because",
+      "Unless"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. the heavy rain 是名詞片語，沒有動詞。2. 讓步（儘管）接名詞用 Despite。3. Although、Because、Unless 都要接句子。4. 選 B。"
+    },
+    {
+     "n": 9,
+     "stem": "We hired a designer ------- work has won several awards.",
+     "opts": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 空格後是名詞 work，再接動詞 has won。2. 「設計師的作品」表所有，用 whose + 名詞。3. who 後面直接接動詞。4. 選 C。"
+    },
+    {
+     "n": 10,
+     "stem": "The manager is responsible ------- training all new employees.",
+     "opts": [
+      "of",
+      "for",
+      "to",
+      "with"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. be responsible for ＝ 負責……。2. 對照：in charge of 才用 of。3. 選 B。"
+    },
+    {
+     "n": 11,
+     "stem": "All laptops must be returned to the IT department ------- leaving the company.",
+     "opts": [
+      "prior to",
+      "because",
+      "although",
+      "so that"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 空格後是 V-ing（leaving），要用介系詞。2. prior to ＝ before（在……之前），是介系詞片語。3. because、although、so that 都是連接詞，要接句子。4. 選 A。"
+    },
+    {
+     "n": 12,
+     "stem": "The new printer is easy to use, ------- many employees prefer it.",
+     "opts": [
+      "so",
+      "but",
+      "because of",
+      "despite"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 前後都是完整句子，要連接詞。2. 前面是原因（好用），後面是結果（大家喜歡），用 so（所以）。3. but 表轉折，意思不對。4. 選 A。"
+    }
+   ]
+  },
+  {
+   "kind": "p7",
+   "heading": "Part 7 短篇閱讀（建議 9 分鐘）",
+   "tip": "先讀題目、圈關鍵字（Why、again、receipts、fees），再回原文找那一句。from…to 是關閉期間，reopen 才是恢復日。instead of 後面是「不要做」的事。pay ＝ cover。",
+   "passage": [
+    "E-mail",
+    "To: All Staff  /  From: Karen Wu, Office Manager  /  Subject: Parking Lot Repaving",
+    "The employee parking lot behind our building will be closed from Monday, December 14, to Wednesday, December 16, while it is being repaved. It will reopen on Thursday, December 17.",
+    "During the closure, staff may park at the City Center Garage on Pine Street. The company will pay the parking fees. Please keep your receipt and give it to the front desk instead of submitting it through the online system.",
+    "If you have any questions, contact me at extension 214."
+   ],
+   "qs": [
+    {
+     "n": 13,
+     "stem": "Why is the e-mail being sent?",
+     "opts": [
+      "To announce a new office location",
+      "To explain a temporary parking change",
+      "To introduce a new office manager",
+      "To ask staff to work from home"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 看主旨 Parking Lot Repaving 和第一句 will be closed … while it is being repaved。2. closed 三天 ＝ temporary（暫時的）。3. 選 B。"
+    },
+    {
+     "n": 14,
+     "stem": "When can employees use the parking lot again?",
+     "opts": [
+      "December 14",
+      "December 15",
+      "December 16",
+      "December 17"
+     ],
+     "ans": 3,
+     "exp": "判斷步驟：1. It will reopen on Thursday, December 17。2. 12/14 是開始關閉，12/16 是最後一天，都是時間干擾。3. 選 D。"
+    },
+    {
+     "n": 15,
+     "stem": "What should employees do with their parking receipts?",
+     "opts": [
+      "Throw them away",
+      "Upload them online",
+      "Give them to the front desk",
+      "Send them to Ms. Wu by e-mail"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 找 receipt 那一句：keep your receipt and give it to the front desk instead of … the online system。2. instead of 後面是「不要做」的事，所以 B 是陷阱。3. 選 C。"
+    },
+    {
+     "n": 16,
+     "stem": "What is indicated about the parking fees?",
+     "opts": [
+      "Employees must pay them.",
+      "The company will cover them.",
+      "They are paid on Pine Street only on weekends.",
+      "They will increase next month."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 原文 The company will pay the parking fees。2. pay ＝ cover（支付、負擔），換句話說。3. 選 B。"
+    }
+   ]
+  },
+  {
+   "kind": "part2",
+   "heading": "Part 2 聽力應答（建議 6 分鐘）",
+   "tip": "先聽清楚第一個字（Why don't we／or／When／Didn't／Who／How often）。提議句不選 Because；A or B 問句和 Wh 問句不選 Yes。相近音（break／broke、training／raining、call／fall）通常是陷阱。",
+   "qs": [
+    {
+     "n": 17,
+     "stem": "Why don't we take a short break now?",
+     "opts": [
+      "Because it broke yesterday.",
+      "That's a good idea.",
+      "For about an hour."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. Why don't we…? ＝ 提議。2. B 同意提議。3. A 是 Because 陷阱，又用 break／broke 相近音；C 回答時間長度。",
+     "audio": "d36_17.mp3"
+    },
+    {
+     "n": 18,
+     "stem": "Would you like to sit by the window or near the door?",
+     "opts": [
+      "Yes, I would.",
+      "The window, please.",
+      "I'll close the door."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. A or B 選擇疑問句，先刪 Yes。2. B 直接選窗邊。3. C 重複 door 是陷阱。",
+     "audio": "d36_18.mp3"
+    },
+    {
+     "n": 19,
+     "stem": "When does the training session start?",
+     "opts": [
+      "In Room 5.",
+      "At ten thirty.",
+      "It's raining outside."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. When 問時間。2. B 回答 10:30。3. A 回答地點；C 用 training／raining 相近音。",
+     "audio": "d36_19.mp3"
+    },
+    {
+     "n": 20,
+     "stem": "Didn't Mr. Park call you this morning?",
+     "opts": [
+      "Yes, he wanted to change the meeting time.",
+      "The park is near here.",
+      "I'll fall asleep."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 否定疑問句 Didn't…? 當一般問句回答即可。2. A 說有，並補充原因。3. B 把人名 Park 當公園；C 用 call／fall 相近音。",
+     "audio": "d36_20.mp3"
+    },
+    {
+     "n": 21,
+     "stem": "Who's going to pick up the clients at the airport?",
+     "opts": [
+      "By taxi.",
+      "Mr. Lopez is.",
+      "At gate twelve."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. Who 問人。2. B 給人名。3. A 回答方式、C 回答地點，都用 airport 聯想。",
+     "audio": "d36_21.mp3"
+    },
+    {
+     "n": 22,
+     "stem": "How often do you check your e-mail?",
+     "opts": [
+      "Every hour or so.",
+      "Yes, I checked it.",
+      "At the post office."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. How often 問頻率。2. A「大約每小時」。3. B 是 Yes 陷阱加 check 重複字；C 用 e-mail 聯想 post office。",
+     "audio": "d36_22.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "heading": "Part 4 電話留言（建議 4 分鐘）",
+   "tip": "播放前先讀三題，圈出 Why calling、original time、bring。留言裡有三個時段，題目問的是「為什麼原本的時間不行」，答案在 because 類的說明句；move ＝ change。",
+   "audio": "d36_S.mp3",
+   "script": [
+    "Speaker: Hello, this message is for Mr. Daniel Kim. This is Linda from Bright Smile Dental Clinic. I'm calling about your appointment on Tuesday at ten A.M. Unfortunately, Dr. Hayes will be at a conference that day, so we need to move your appointment. We have openings on Wednesday at three P.M. or Thursday at nine A.M. Please call us back at 555-0142 to let us know which time works for you. Also, please remember to bring your new insurance card. Thank you."
+   ],
+   "qs": [
+    {
+     "n": 23,
+     "stem": "Why is the speaker calling?",
+     "opts": [
+      "To change an appointment",
+      "To advertise a new clinic",
+      "To ask for a payment",
+      "To invite the listener to a conference"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. we need to move your appointment ＝ 改約。2. move ＝ change／reschedule。3. 選 A。conference 是醫生不在的原因，D 是陷阱。"
+    },
+    {
+     "n": 24,
+     "stem": "Why is the original time not possible?",
+     "opts": [
+      "The clinic will be closed for repairs.",
+      "The dentist will be away.",
+      "The listener is too busy.",
+      "The insurance has expired."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. Dr. Hayes will be at a conference that day。2. 去開會 ＝ will be away（不在）。3. 選 B。"
+    },
+    {
+     "n": 25,
+     "stem": "What is the listener asked to bring?",
+     "opts": [
+      "A doctor's letter",
+      "A payment receipt",
+      "An insurance card",
+      "A conference ticket"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 最後 please remember to bring your new insurance card。2. 選 C。"
+    }
+   ]
+  }
+ ]
+}
