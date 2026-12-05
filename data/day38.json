@@ -1,0 +1,347 @@
+{
+ "day": 38,
+ "date": "2026-12-05",
+ "title": "TOEIC 每日練習 Day 38（2026-12-05）",
+ "summary": "最新成績仍是 Day 15 的 15/25，Day 16 之後還沒收到交卷。今天新加：現在完成式配 since、被動 will be held、副詞修飾動詞（carefully）、where 引導關係子句、not only … but also、provided that（只要）。另外複習 if 子句用現在式、much + 比較級、Despite、whose、by 截止日、look forward to + V-ing，以及閱讀、聽力的「日期干擾」和 instead of 陷阱。聽力今天是 Part 4 導覽說明。做完按「交卷」就會自動回傳成績",
+ "sections": [
+  {
+   "kind": "p5",
+   "heading": "Part 5 文法與字彙（建議 11 分鐘）",
+   "tip": "since／for 表持續到現在用 has + p.p.。主詞「被」做用被動 be + p.p.。完整句子後面修飾動詞用副詞 -ly。地點先行詞＋完整句子用 where。看到 not only 找 but also。despite、because of 是介系詞接名詞；provided that、although 是連接詞接句子。",
+   "qs": [
+    {
+     "n": 1,
+     "stem": "If the weather ------- good tomorrow, the company picnic will be held in the park.",
+     "opts": [
+      "is",
+      "was",
+      "will be",
+      "being"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 主要子句 will be held ＝ 真實可能的未來。2. 條件 if 子句用現在式代替未來式，不能用 will be。3. the weather 單數用 is。4. 選 A。"
+    },
+    {
+     "n": 2,
+     "stem": "Ms. Chen ------- at this company since 2019.",
+     "opts": [
+      "works",
+      "worked",
+      "has worked",
+      "is working"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 句尾 since 2019 ＝ 從 2019 年到現在。2. since／for 表「持續到現在」用現在完成式 has + p.p.。3. worked 是單純過去，跟 since 不搭。4. 選 C。"
+    },
+    {
+     "n": 3,
+     "stem": "The annual conference ------- in Singapore next October.",
+     "opts": [
+      "holds",
+      "will hold",
+      "will be held",
+      "is holding"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 會議是「被舉辦」，主詞不會自己舉辦，要用被動 be + p.p.。2. next October 是未來，用 will be held。3. will hold、holds 都是主動。4. 選 C。"
+    },
+    {
+     "n": 4,
+     "stem": "Please read the instructions ------- before using the machine.",
+     "opts": [
+      "careful",
+      "carefully",
+      "care",
+      "carefulness"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. read the instructions 已經是完整句子（動詞＋受詞）。2. 修飾動詞 read 要用副詞。3. -ly 結尾 carefully 是副詞。4. 選 B。"
+    },
+    {
+     "n": 5,
+     "stem": "The new printer is ------- faster than the old one.",
+     "opts": [
+      "very",
+      "much",
+      "most",
+      "many"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. faster 是比較級。2. 修飾比較級用 much／far／even。3. very 不修飾比較級；most 是最高級；many 修飾可數名詞。4. 選 B。"
+    },
+    {
+     "n": 6,
+     "stem": "------- the heavy traffic, Mr. Lee arrived at the meeting on time.",
+     "opts": [
+      "Although",
+      "Despite",
+      "Because",
+      "Unless"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. the heavy traffic 是名詞片語，沒有動詞。2. 「儘管塞車還是準時」是讓步，接名詞用 Despite。3. Although、Because、Unless 都是連接詞，要接句子。4. 選 B。"
+    },
+    {
+     "n": 7,
+     "stem": "The hotel ------- we stayed last month has a beautiful garden.",
+     "opts": [
+      "which",
+      "where",
+      "who",
+      "whose"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 空格後 we stayed 是完整句子，沒有缺主詞或受詞。2. 先行詞 The hotel 是地點，後面句子不缺東西，用 where（＝ at which）。3. which 後面要缺受詞，例如 The hotel which we booked。4. 選 B。"
+    },
+    {
+     "n": 8,
+     "stem": "All application forms must be submitted ------- Friday, December 18.",
+     "opts": [
+      "until",
+      "by",
+      "since",
+      "during"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. submit（繳交）是一次完成的動作。2. 截止期限用 by。3. until 用在持續的動作（stay open until 9）。4. 選 B。"
+    },
+    {
+     "n": 9,
+     "stem": "The new manager is not only friendly ------- very experienced.",
+     "opts": [
+      "and",
+      "or",
+      "but also",
+      "either"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 固定搭配 not only A but also B（不但 A 而且 B）。2. 看到 not only 就找 but also。3. 選 C。"
+    },
+    {
+     "n": 10,
+     "stem": "Mr. Kim, ------- office is on the third floor, will lead the training.",
+     "opts": [
+      "who",
+      "whose",
+      "which",
+      "whom"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 空格後是名詞 office，再接動詞 is。2. 「Mr. Kim 的辦公室」表所有，用 whose + 名詞。3. who 後面直接接動詞。4. 選 B。"
+    },
+    {
+     "n": 11,
+     "stem": "We look forward to ------- you at the opening ceremony.",
+     "opts": [
+      "see",
+      "seeing",
+      "saw",
+      "be seen"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. look forward to 的 to 是介系詞。2. 介系詞後面接 V-ing。3. 選 B。"
+    },
+    {
+     "n": 12,
+     "stem": "Customers can return items within 30 days ------- they keep the receipt.",
+     "opts": [
+      "provided that",
+      "in spite of",
+      "because of",
+      "instead of"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 空格後 they keep the receipt 是完整句子，要用連接詞。2. 意思是「只要保留收據就可以退貨」，provided that ＝ 只要、如果。3. in spite of、because of、instead of 都是介系詞，不能接句子。4. 選 A。"
+    }
+   ]
+  },
+  {
+   "kind": "p7",
+   "heading": "Part 7 短篇閱讀（建議 9 分鐘）",
+   "tip": "先讀題目、圈關鍵字（mainly about、When、asked to do、park），再回原文找那一句。文中有四個日期（12、17、19、21），first planned 是舊日期，by 是截止日。instead of 後面是「不要做」的事。",
+   "passage": [
+    "E-mail",
+    "To: All staff | From: Linda Park, Office Manager | Subject: Office move",
+    "As you know, our team is moving to the new office on Harbor Street. The move was first planned for December 12, but the building inspection took longer than expected, so it will now take place on Saturday, December 19.",
+    "Please pack your desk items into the boxes provided by Thursday, December 17. Moving staff will carry the boxes for you, so you do not need to come in on Saturday. Computers will be moved by the IT team, not by the movers.",
+    "Starting Monday, December 21, please use the new parking area behind the building instead of the street in front. If you have questions, call me at extension 214."
+   ],
+   "qs": [
+    {
+     "n": 13,
+     "stem": "What is the e-mail mainly about?",
+     "opts": [
+      "A new parking fee",
+      "Plans for moving to a new office",
+      "A building inspection job opening",
+      "A holiday party"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 主旨 Subject: Office move，第一句 our team is moving to the new office。2. 選 B。parking、inspection 只是細節。"
+    },
+    {
+     "n": 14,
+     "stem": "When will the move take place?",
+     "opts": [
+      "December 12",
+      "December 17",
+      "December 19",
+      "December 21"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. it will now take place on Saturday, December 19。2. 12 是原本計畫（first planned）、17 是打包截止日、21 是開始用新停車場，都是日期干擾。3. 選 C。"
+    },
+    {
+     "n": 15,
+     "stem": "What are employees asked to do?",
+     "opts": [
+      "Pack their belongings",
+      "Come to work on Saturday",
+      "Move their own computers",
+      "Call the building inspector"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Please pack your desk items into the boxes。2. desk items ＝ belongings（個人物品）。3. 原文說 do not need to come in on Saturday；電腦由 IT 搬。4. 選 A。"
+    },
+    {
+     "n": 16,
+     "stem": "According to the e-mail, where should staff park after December 21?",
+     "opts": [
+      "On the street in front",
+      "On Harbor Street",
+      "Behind the building",
+      "In the IT department"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. use the new parking area behind the building instead of the street in front。2. instead of 後面是「不要做」的，A 是陷阱。3. 選 C。"
+    }
+   ]
+  },
+  {
+   "kind": "part2",
+   "heading": "Part 2 聽力應答（建議 6 分鐘）",
+   "tip": "先聽清楚第一個字（Would you like me／or／When／haven't you／Who／Why）。Wh 問句和 A or B 問句不選 Yes。只有 Why 問句可以選 Because。相近音（invoice／voice、flight／light、accountant／count）通常是陷阱。",
+   "qs": [
+    {
+     "n": 17,
+     "stem": "Would you like me to send you the file?",
+     "opts": [
+      "Yes, that would be helpful.",
+      "I sent it to Tokyo.",
+      "It's a big file cabinet."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Would you like me to…? ＝ 提議幫忙。2. A 接受提議。3. B 用 send／sent 重複字；C 用 file 重複字，都是陷阱。",
+     "audio": "d38_17.mp3"
+    },
+    {
+     "n": 18,
+     "stem": "Is the meeting in Room A or Room B?",
+     "opts": [
+      "Yes, it's a meeting.",
+      "It's in Room B.",
+      "At ten o'clock."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. A or B 選擇疑問句，先刪 Yes。2. B 直接選 Room B。3. C 回答時間。",
+     "audio": "d38_18.mp3"
+    },
+    {
+     "n": 19,
+     "stem": "When does the train to Boston leave?",
+     "opts": [
+      "From platform three.",
+      "In about twenty minutes.",
+      "Yes, I'm training new staff."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. When 問時間。2. B「大約二十分鐘後」。3. A 回答地點；C 用 train／training 一字多義陷阱，又用 Yes 回答 Wh 問句。",
+     "audio": "d38_19.mp3"
+    },
+    {
+     "n": 20,
+     "stem": "You've met our new accountant, haven't you?",
+     "opts": [
+      "Yes, at the meeting yesterday.",
+      "I'll count them again.",
+      "No, the account is closed."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 附加問句當一般問句回答：有沒有見過。2. A「有，昨天開會時」。3. B 用 accountant／count 相近音；C 用 accountant／account 相近音。",
+     "audio": "d38_20.mp3"
+    },
+    {
+     "n": 21,
+     "stem": "Who should I give this invoice to?",
+     "opts": [
+      "Leave it with Ms. Patel.",
+      "Twice a month.",
+      "It's in my voice mail."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Who 問人。2. A 給人名（交給 Patel 小姐）。3. B 回答頻率；C 用 invoice／voice 相近音。",
+     "audio": "d38_21.mp3"
+    },
+    {
+     "n": 22,
+     "stem": "Why was the flight canceled?",
+     "opts": [
+      "Because of the snowstorm.",
+      "I'll take an earlier light.",
+      "Yes, I booked it."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Why 問原因，這題可以選 Because。2. A「因為暴風雪」。3. B 用 flight／light 相近音；C 用 Yes 回答 Wh 問句。",
+     "audio": "d38_22.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "heading": "Part 4 導覽說明（建議 4 分鐘）",
+   "tip": "播放前先讀三題，圈出 Where begin、not to do、free gift。聽到 usually … but … instead，答案在 instead 那一句。注意可以拍照和不能拍照的地點不同；pictures ＝ photos。",
+   "audio": "d38_S.mp3",
+   "script": [
+    "Speaker: Good morning, and welcome to Greenfield Electronics. Before we start today's tour, I have a few announcements. Our tour usually begins in the main factory, but the factory floor is being cleaned this morning, so we'll start at the product display room on the second floor instead. The tour will last about ninety minutes. Photos are allowed in the display room, but please don't take any pictures in the factory. At the end of the tour, each of you will receive a free set of headphones at the gift shop. Please show your visitor badge to get them."
+   ],
+   "qs": [
+    {
+     "n": 23,
+     "stem": "Where will the tour begin today?",
+     "opts": [
+      "In the main factory",
+      "In the gift shop",
+      "In the product display room",
+      "In the parking lot"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. usually begins in the main factory, but … we'll start at the product display room … instead。2. usually 是平常，instead 後面是今天的新安排。3. 選 C。"
+    },
+    {
+     "n": 24,
+     "stem": "What are visitors asked not to do?",
+     "opts": [
+      "Take photos in the factory",
+      "Wear their badges",
+      "Visit the gift shop",
+      "Leave before the end"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. please don't take any pictures in the factory。2. pictures ＝ photos。3. 展示室可以拍照，要分清楚地點。4. 選 A。"
+    },
+    {
+     "n": 25,
+     "stem": "How can visitors get a free gift?",
+     "opts": [
+      "By filling out a survey",
+      "By showing a badge",
+      "By buying a product",
+      "By joining a factory tour online"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. Please show your visitor badge to get them（耳機）。2. 選 B。"
+    }
+   ]
+  }
+ ]
+}
