@@ -1,0 +1,350 @@
+{
+ "day": 39,
+ "date": "2026-12-06",
+ "title": "TOEIC 每日練習 Day 39（2026-12-06）",
+ "summary": "最新成績仍是 Day 15 的 15/25，Day 16 之後還沒收到交卷。今天新加：for／since 搭現在完成式、enjoy + V-ing、比較級 + than、both … and、during／while、過去式被動 was prepared。複習 if 子句用現在式、Despite、whose、by 截止日、-ed／-ing 情緒形容詞、look forward to + V-ing。閱讀練「時間範圍」判斷，聽力是 Part 3 兩人對話。做完按「交卷」就會自動回傳成績",
+ "sections": [
+  {
+   "kind": "p5",
+   "heading": "Part 5 文法與字彙（建議 11 分鐘）",
+   "tip": "for + 一段時間、since + 起點。enjoy／avoid／finish 後接 V-ing。比較級 -er 配 than。看到 both 找 and。during、despite 是介系詞接名詞；while、even though 是連接詞接句子。主詞「被」做用被動 be + p.p.。人「感到」用 -ed。",
+   "qs": [
+    {
+     "n": 1,
+     "stem": "If the order ------- by Friday, we will ship it the same day.",
+     "opts": [
+      "arrives",
+      "arrived",
+      "will arrive",
+      "arriving"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 主要子句 will ship ＝ 真實可能的未來。2. if 子句用現在式代替未來式。3. the order 單數用 arrives。4. 選 A。"
+    },
+    {
+     "n": 2,
+     "stem": "Mr. Ito has been the branch manager ------- five years.",
+     "opts": [
+      "since",
+      "for",
+      "during",
+      "by"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 現在完成式表持續到現在。2. 後面接「一段時間」five years 用 for。3. since 接「起點」，例如 since 2021。4. 選 B。"
+    },
+    {
+     "n": 3,
+     "stem": "Most customers enjoy ------- online because it saves time.",
+     "opts": [
+      "shop",
+      "to shop",
+      "shopping",
+      "shopped"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. enjoy 後面固定接 V-ing（同類：avoid、finish、consider、mind）。2. 不能接 to V。3. 選 C。"
+    },
+    {
+     "n": 4,
+     "stem": "Our new laptop is lighter ------- the previous model.",
+     "opts": [
+      "than",
+      "then",
+      "as",
+      "more"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. lighter 是比較級（-er）。2. 比較級後面配 than。3. then 是「然後」，拼字陷阱。4. 選 A。"
+    },
+    {
+     "n": 5,
+     "stem": "Both the sales team ------- the marketing team will attend the workshop.",
+     "opts": [
+      "or",
+      "nor",
+      "and",
+      "but"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 固定搭配 both A and B（A 和 B 都）。2. either…or、neither…nor 要成對。3. 選 C。"
+    },
+    {
+     "n": 6,
+     "stem": "Please turn off your phones ------- the presentation.",
+     "opts": [
+      "while",
+      "during",
+      "when",
+      "since"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. the presentation 是名詞，沒有動詞。2. 接名詞的「在…期間」用介系詞 during。3. while 是連接詞，要接句子（while the speaker is talking）。4. 選 B。"
+    },
+    {
+     "n": 7,
+     "stem": "The report ------- by the finance department last week.",
+     "opts": [
+      "prepared",
+      "was prepared",
+      "has prepared",
+      "is preparing"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 報告是「被準備」，用被動 be + p.p.。2. last week 是過去，用 was prepared。3. prepared、has prepared 都是主動。4. 選 B。"
+    },
+    {
+     "n": 8,
+     "stem": "------- the bad weather, the outdoor concert was not canceled.",
+     "opts": [
+      "Even though",
+      "Despite",
+      "Because",
+      "So"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. the bad weather 是名詞片語。2. 「儘管天氣差，還是沒取消」是讓步，接名詞用 Despite。3. Even though 接句子；Because、So 意思不對。4. 選 B。"
+    },
+    {
+     "n": 9,
+     "stem": "The designer ------- work won the award will speak at the event.",
+     "opts": [
+      "who",
+      "whose",
+      "which",
+      "whom"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 空格後是名詞 work，再接動詞 won。2. 「設計師的作品」表所有，用 whose + 名詞。3. 選 B。"
+    },
+    {
+     "n": 10,
+     "stem": "All employees must complete the safety training ------- the end of this month.",
+     "opts": [
+      "until",
+      "by",
+      "since",
+      "at"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. complete（完成）是一次完成的動作。2. 截止期限用 by。3. until 用在持續的動作。4. 選 B。"
+    },
+    {
+     "n": 11,
+     "stem": "The staff were ------- with the results of the new system.",
+     "opts": [
+      "satisfying",
+      "satisfied",
+      "satisfy",
+      "satisfaction"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 主詞是人（The staff），表示「感到滿意」用 -ed。2. -ing 形容「讓人覺得…」的事物，例如 satisfying results。3. 選 B。"
+    },
+    {
+     "n": 12,
+     "stem": "We are looking forward to ------- with your company again.",
+     "opts": [
+      "work",
+      "working",
+      "worked",
+      "be worked"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. look forward to 的 to 是介系詞。2. 介系詞後面接 V-ing。3. 選 B。"
+    }
+   ]
+  },
+  {
+   "kind": "p7",
+   "heading": "Part 7 短篇閱讀（建議 9 分鐘）",
+   "tip": "先讀題目、圈關鍵字（purpose、December 20、closed all day、parking pass），再回原文找那一句。題目給的日期要比對原文的「期間」（From … to …）。regular hours 是平常時間，close early 不等於整天關。",
+   "passage": [
+    "Notice",
+    "Riverside Mall — Holiday Hours",
+    "During the holiday season, Riverside Mall will extend its opening hours. From December 14 to December 31, the mall will be open from 9:00 A.M. to 11:00 P.M. Our regular hours are 10:00 A.M. to 9:00 P.M.",
+    "Please note that the mall will close early, at 6:00 P.M., on December 24, and it will be closed all day on January 1. Regular hours will return on January 2.",
+    "Shoppers who spend more than $100 in one day can receive a free parking pass at the information desk on the first floor. Please bring your receipts."
+   ],
+   "qs": [
+    {
+     "n": 13,
+     "stem": "What is the purpose of the notice?",
+     "opts": [
+      "To announce a new store",
+      "To explain changes in opening hours",
+      "To advertise a parking garage",
+      "To hire holiday workers"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 標題 Holiday Hours，第一句 will extend its opening hours。2. 選 B。parking 只是細節。"
+    },
+    {
+     "n": 14,
+     "stem": "What time will the mall close on December 20?",
+     "opts": [
+      "6:00 P.M.",
+      "9:00 P.M.",
+      "10:00 P.M.",
+      "11:00 P.M."
+     ],
+     "ans": 3,
+     "exp": "判斷步驟：1. 12/20 落在 December 14 to December 31 之間。2. 這段時間 open from 9:00 A.M. to 11:00 P.M.。3. 9:00 P.M. 是平常（regular）時間；6:00 P.M. 只限 12/24。4. 選 D。"
+    },
+    {
+     "n": 15,
+     "stem": "When will the mall be closed all day?",
+     "opts": [
+      "December 14",
+      "December 24",
+      "December 31",
+      "January 1"
+     ],
+     "ans": 3,
+     "exp": "判斷步驟：1. it will be closed all day on January 1。2. 12/24 只是提早關（close early），不是整天關。3. 選 D。"
+    },
+    {
+     "n": 16,
+     "stem": "How can shoppers get a free parking pass?",
+     "opts": [
+      "By spending over $100 in one day",
+      "By arriving before 10:00 A.M.",
+      "By calling the mall",
+      "By shopping on January 2"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Shoppers who spend more than $100 in one day can receive a free parking pass。2. more than ＝ over。3. 選 A。"
+    }
+   ]
+  },
+  {
+   "kind": "part2",
+   "heading": "Part 2 聽力應答（建議 6 分鐘）",
+   "tip": "先聽清楚第一個字（Could you／or／Where／Didn't／Who／How long）。Wh 問句和 A or B 問句不選 Yes。重複字、相近音（call／fall、project／product）通常是陷阱。",
+   "qs": [
+    {
+     "n": 17,
+     "stem": "Could you help me move these chairs?",
+     "opts": [
+      "Sure, where do you want them?",
+      "They moved last year.",
+      "Yes, the chair is comfortable."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Could you…? ＝ 請求幫忙。2. A 答應並追問放哪裡。3. B 用 move／moved 重複字；C 用 chair 重複字。",
+     "audio": "d39_17.mp3"
+    },
+    {
+     "n": 18,
+     "stem": "Should we take a taxi or the bus?",
+     "opts": [
+      "Yes, I should.",
+      "The bus is cheaper.",
+      "It takes two hours."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. A or B 選擇疑問句，先刪 Yes。2. B 選公車（比較便宜）。3. C 用 take 重複字。",
+     "audio": "d39_18.mp3"
+    },
+    {
+     "n": 19,
+     "stem": "Where can I find the printer paper?",
+     "opts": [
+      "In the supply closet.",
+      "Yes, I read the paper.",
+      "At three o'clock."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Where 問地點。2. A「在儲藏櫃裡」。3. B 用 paper（報紙）一字多義，又用 Yes 回答 Wh 問句；C 回答時間。",
+     "audio": "d39_19.mp3"
+    },
+    {
+     "n": 20,
+     "stem": "Didn't Ms. Lopez call this morning?",
+     "opts": [
+      "Yes, she left a message.",
+      "I'll fall asleep.",
+      "Call me Maria."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 否定問句當一般問句回答：她有沒有打來。2. A「有，她留了言」。3. B 用 call／fall 相近音；C 用 call 重複字。",
+     "audio": "d39_20.mp3"
+    },
+    {
+     "n": 21,
+     "stem": "Who's responsible for the new project?",
+     "opts": [
+      "Mr. Chen is in charge.",
+      "It's a new product.",
+      "Yes, it's very responsible."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Who 問人。2. A 給人名（in charge ＝ responsible for）。3. B 用 project／product 相近音；C 用 Yes 回答 Wh 問句。",
+     "audio": "d39_21.mp3"
+    },
+    {
+     "n": 22,
+     "stem": "How long will the repairs take?",
+     "opts": [
+      "About two days.",
+      "Yes, I'll take it.",
+      "In the repair shop."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. How long 問多久。2. A「大約兩天」。3. B 用 take 重複字＋Yes；C 用 repair 重複字，回答地點。",
+     "audio": "d39_22.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "heading": "Part 3 簡短對話（建議 4 分鐘）",
+   "tip": "播放前先讀三題，圈出 Why call、What room、do next。聽到 already reserved 就知道原本的房間不行，答案在後面提議的房間。next 題答案通常在最後一句。book ＝ reserve、snacks ＝ refreshments。",
+   "audio": "d39_S.mp3",
+   "script": [
+    "Woman: Hi, this is Karen from the sales department. I'd like to book the large meeting room for Thursday afternoon. We have clients visiting from Seoul.",
+    "Man: Let me check. Hmm, the large room is already reserved on Thursday afternoon. But Room 205 is free, and it holds twelve people.",
+    "Woman: That should work. There will be eight of us. Can you also arrange coffee and some snacks?",
+    "Man: Of course. I'll order refreshments from the cafeteria. I'll send you a confirmation e-mail in a few minutes."
+   ],
+   "qs": [
+    {
+     "n": 23,
+     "stem": "Why does the woman call?",
+     "opts": [
+      "To cancel a trip",
+      "To reserve a meeting room",
+      "To order new chairs",
+      "To visit Seoul"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 女子開頭說 I'd like to book the large meeting room。2. book ＝ reserve。3. 選 B。Seoul 是客戶來的地方，是干擾。"
+    },
+    {
+     "n": 24,
+     "stem": "What room will the woman most likely use?",
+     "opts": [
+      "The large meeting room",
+      "Room 205",
+      "Room 212",
+      "The cafeteria"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 大會議室 already reserved（已被訂走）。2. 男子提議 Room 205，女子回答 That should work。3. 選 B。"
+    },
+    {
+     "n": 25,
+     "stem": "What will the man do next?",
+     "opts": [
+      "Send an e-mail",
+      "Call the clients",
+      "Clean the room",
+      "Buy a ticket"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 最後一句 I'll send you a confirmation e-mail in a few minutes。2. 「next 下一步」題答案常在最後一句。3. 選 A。"
+    }
+   ]
+  }
+ ]
+}
