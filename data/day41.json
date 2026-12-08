@@ -1,0 +1,350 @@
+{
+ "day": 41,
+ "date": "2026-12-08",
+ "title": "TOEIC 每日練習 Day 41（2026-12-08）",
+ "summary": "最新成績仍是 Day 15 的 15/25，Day 16 之後還沒收到交卷。今天新加：had better + 原形、使役動詞 make + 人 + 原形、be allowed to、the most 最高級、spend + 時間 + V-ing、too … for 人 to V、otherwise。複習 if 子句用現在式、since + 子句、In spite of、look forward to + V-ing、whose。閱讀是大樓網路暫停公告（時間干擾、NOT 題），聽力是 Part 3 訂餐對話。做完按「交卷」就會自動回傳成績",
+ "sections": [
+  {
+   "kind": "p5",
+   "heading": "Part 5 文法與字彙（建議 11 分鐘）",
+   "tip": "had better、make、let 後面接原形；allow、ask 用 to V（被動 be allowed to）。spend + 時間 + V-ing。too + 形容詞 + for 人 + to V。the most + 形容詞 ＝ 最高級。otherwise 否則。In spite of／Despite 接名詞、Although 接子句。",
+   "qs": [
+    {
+     "n": 1,
+     "stem": "If it ------- tomorrow, the company picnic will be moved indoors.",
+     "opts": [
+      "rain",
+      "rains",
+      "rained",
+      "will rain"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 主要子句 will be moved ＝ 真實可能的未來。2. if 子句用現在式代替未來式，不用 will rain。3. it 單數，用 rains。4. 選 B。"
+    },
+    {
+     "n": 2,
+     "stem": "You had better ------- your password regularly.",
+     "opts": [
+      "change",
+      "to change",
+      "changing",
+      "changed"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. had better（最好）是助動詞片語。2. 後面直接接原形動詞，不加 to。3. 同類：would rather go、should go。4. 選 A。"
+    },
+    {
+     "n": 3,
+     "stem": "The manager made everyone ------- the safety video.",
+     "opts": [
+      "watch",
+      "to watch",
+      "watching",
+      "watched"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. make + 人 + 原形動詞 ＝ 讓／叫某人做。2. 使役動詞 make、let、have 後面用原形。3. 對比：allow／ask + 人 + to V。4. 選 A。"
+    },
+    {
+     "n": 4,
+     "stem": "Employees are not ------- to use the copy machine for personal documents.",
+     "opts": [
+      "allow",
+      "allowing",
+      "allowed",
+      "allows"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 前面有 are not，後面有 to use。2. 員工是「被允許」，用被動 be allowed to + V。3. 選 C。"
+    },
+    {
+     "n": 5,
+     "stem": "This is ------- hotel in the city.",
+     "opts": [
+      "expensive",
+      "more expensive",
+      "the most expensive",
+      "most expensive than"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. in the city 表示在一個範圍裡比較，用最高級。2. 多音節形容詞最高級 the most + 形容詞，前面要有 the。3. 選 C。"
+    },
+    {
+     "n": 6,
+     "stem": "Mr. Lin spent two hours ------- the sales data.",
+     "opts": [
+      "check",
+      "to check",
+      "checking",
+      "checked"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. spend + 時間 + V-ing ＝ 花時間做某事。2. 不是 spend to V。3. 選 C。"
+    },
+    {
+     "n": 7,
+     "stem": "The box was too heavy ------- one person to carry.",
+     "opts": [
+      "for",
+      "of",
+      "with",
+      "by"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. too + 形容詞 + for + 人 + to V ＝ 對某人來說太…而不能。2. for 引出動作的人。3. 選 A。"
+    },
+    {
+     "n": 8,
+     "stem": "Please submit the form by Friday; -------, your request will not be processed.",
+     "opts": [
+      "however",
+      "otherwise",
+      "therefore",
+      "moreover"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 分號後接轉折副詞。2. 「請在週五前交；否則不受理」＝ otherwise（否則）。3. however 是「然而」、therefore 是「因此」、moreover 是「此外」。4. 選 B。"
+    },
+    {
+     "n": 9,
+     "stem": "Ms. Chen has lived in Kaohsiung ------- she was a child.",
+     "opts": [
+      "for",
+      "since",
+      "during",
+      "when"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 現在完成式 has lived 表持續到現在。2. since 可接一個起點子句（she was a child）。3. for 接一段時間。4. 選 B。"
+    },
+    {
+     "n": 10,
+     "stem": "------- the bad weather, the outdoor concert was not canceled.",
+     "opts": [
+      "Although",
+      "In spite of",
+      "Because",
+      "Even though"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. the bad weather 是名詞片語。2. 讓步「儘管」接名詞用 In spite of（＝ Despite）。3. Although、Even though、Because 都是連接詞，要接完整子句。4. 選 B。"
+    },
+    {
+     "n": 11,
+     "stem": "We look forward to ------- with your team next month.",
+     "opts": [
+      "work",
+      "working",
+      "worked",
+      "be working"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. look forward to 的 to 是介系詞。2. 介系詞後面接 V-ing。3. 選 B。"
+    },
+    {
+     "n": 12,
+     "stem": "The customer ------- order was delayed received a discount coupon.",
+     "opts": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 空格後是名詞 order，再接動詞 was delayed。2. 「顧客的訂單」表所有，用 whose + 名詞。3. 選 C。"
+    }
+   ]
+  },
+  {
+   "kind": "p7",
+   "heading": "Part 7 短篇閱讀（建議 9 分鐘）",
+   "tip": "先讀題目、圈關鍵字（purpose、work again、NOT、before leaving on Friday）。注意開始時間和恢復時間不要搞混。NOT 題逐一對照原文刪除。「有問題才聯絡」不等於「必須做」。",
+   "passage": [
+    "Notice",
+    "To all staff at Greenfield Office Tower",
+    "The building's internet service will be unavailable on Saturday, December 12, from 8:00 A.M. to 2:00 P.M. while new network equipment is installed. Internet service is expected to return by 2:00 P.M. at the latest.",
+    "Staff who need to work that morning are asked to work from home. The building itself will remain open, and the elevators and heating will operate as usual.",
+    "Please save any important files to your computer before you leave on Friday. If you have questions, contact Kevin Ho in the IT department at extension 214. We apologize for any inconvenience."
+   ],
+   "qs": [
+    {
+     "n": 13,
+     "stem": "What is the purpose of the notice?",
+     "opts": [
+      "To announce a temporary internet outage",
+      "To introduce a new IT manager",
+      "To explain a building closure",
+      "To advertise new computers"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 第一段 internet service will be unavailable … from 8:00 to 2:00。2. 只有半天 ＝ temporary outage（暫時中斷）。3. 大樓仍開放，C 錯。4. 選 A。"
+    },
+    {
+     "n": 14,
+     "stem": "When will the internet service most likely work again?",
+     "opts": [
+      "On Friday evening",
+      "On Saturday at 8:00 A.M.",
+      "On Saturday by 2:00 P.M.",
+      "On Monday morning"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. expected to return by 2:00 P.M. at the latest。2. 8:00 A.M. 是中斷開始的時間（時間干擾）。3. 選 C。"
+    },
+    {
+     "n": 15,
+     "stem": "What is NOT mentioned as working normally on Saturday?",
+     "opts": [
+      "The elevators",
+      "The heating",
+      "The building entrance",
+      "The internet"
+     ],
+     "ans": 3,
+     "exp": "判斷步驟：1. NOT 題逐一刪除。2. building will remain open、elevators and heating will operate as usual。3. 網路是中斷的。4. 選 D。"
+    },
+    {
+     "n": 16,
+     "stem": "What are staff asked to do before leaving on Friday?",
+     "opts": [
+      "Call extension 214",
+      "Save important files",
+      "Turn off the heating",
+      "Install new equipment"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. Please save any important files … before you leave on Friday。2. 分機 214 是「有問題才打」，不是必做（干擾）。3. 選 B。"
+    }
+   ]
+  },
+  {
+   "kind": "part2",
+   "heading": "Part 2 聽力應答（建議 6 分鐘）",
+   "tip": "先聽第一個字（Could you／or／Where／Didn't／Who／How much）。Wh 問句和 A or B 問句不選 Yes。重複字、相近音（call／fall、supplies／supply）通常是陷阱。",
+   "qs": [
+    {
+     "n": 17,
+     "stem": "Could you help me move these chairs?",
+     "opts": [
+      "Sure, where do you want them?",
+      "They're very comfortable.",
+      "I moved here last year."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Could you…? ＝ 請求幫忙。2. A 答應並反問要放哪。3. B 講椅子舒適，答非所問；C 用 move／moved 重複字。",
+     "audio": "d41_17.mp3"
+    },
+    {
+     "n": 18,
+     "stem": "Should we take a taxi or the subway?",
+     "opts": [
+      "Yes, we should.",
+      "The subway is faster.",
+      "It takes about an hour."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. A or B 選擇疑問句，先刪 Yes。2. B 選地鐵並給理由。3. C 用 take／takes 重複字。",
+     "audio": "d41_18.mp3"
+    },
+    {
+     "n": 19,
+     "stem": "Where can I find the meeting schedule?",
+     "opts": [
+      "It's on the company website.",
+      "At three o'clock.",
+      "Nice to meet you."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Where 問地點。2. A 給位置（網站上）。3. B 回答時間；C 用 meeting／meet 相近字。",
+     "audio": "d41_19.mp3"
+    },
+    {
+     "n": 20,
+     "stem": "Didn't Mr. Lee call you this morning?",
+     "opts": [
+      "No, not yet.",
+      "I'll fall asleep.",
+      "Yes, it's my phone number."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 否定問句當一般問句：李先生今早有沒有打給你。2. A「還沒有」。3. B 用 call／fall 相近音；C 雖有 Yes 但內容不符。",
+     "audio": "d41_20.mp3"
+    },
+    {
+     "n": 21,
+     "stem": "Who's in charge of ordering office supplies?",
+     "opts": [
+      "In the supply room.",
+      "Mr. Brown is.",
+      "Yes, I ordered it."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. Who 問人。2. B 給人名。3. A 用 supplies／supply 重複字並回答地點；C 用 Yes 回答 Wh 問句。",
+     "audio": "d41_21.mp3"
+    },
+    {
+     "n": 22,
+     "stem": "How much does the new laptop cost?",
+     "opts": [
+      "About eight hundred dollars.",
+      "I use it every day.",
+      "Yes, it's very light."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. How much 問價錢。2. A 給金額。3. B 回答頻率；C 用 Yes 回答 Wh 問句。",
+     "audio": "d41_22.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "heading": "Part 3 訂餐對話（建議 4 分鐘）",
+   "tip": "播放前先讀三題，圈 Why calling、request、send this afternoon。打電話的目的通常在第一句。注意同義替換：options ＝ choices。",
+   "audio": "d41_S.mp3",
+   "script": [
+    "W: Hi, this is Rachel from the marketing team. I'd like to order lunch for our training session on Thursday. We'll have about fifteen people.",
+    "M: Sure. We have sandwich trays and pasta. Which would you prefer?",
+    "W: Sandwiches, please. Some of our staff don't eat meat, so could you include a few vegetarian options?",
+    "M: No problem. We can deliver to your office at eleven thirty. I'll e-mail you the bill this afternoon."
+   ],
+   "qs": [
+    {
+     "n": 23,
+     "stem": "Why is the woman calling?",
+     "opts": [
+      "To cancel a meeting",
+      "To order food for an event",
+      "To complain about a delivery",
+      "To book a training room"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 女子開頭 I'd like to order lunch for our training session。2. order lunch ＝ order food。3. training 只是場合，不是要訂教室（D 干擾）。4. 選 B。"
+    },
+    {
+     "n": 24,
+     "stem": "What does the woman request?",
+     "opts": [
+      "A larger room",
+      "Free delivery",
+      "Vegetarian choices",
+      "Pasta dishes"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. could you include a few vegetarian options?。2. options ＝ choices。3. 她選的是 sandwiches，不是 pasta（D 干擾）。4. 選 C。"
+    },
+    {
+     "n": 25,
+     "stem": "What will the man send this afternoon?",
+     "opts": [
+      "A menu",
+      "A bill",
+      "A map",
+      "A contract"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 男子最後說 I'll e-mail you the bill this afternoon。2. bill ＝ 帳單。3. 選 B。"
+    }
+   ]
+  }
+ ]
+}
