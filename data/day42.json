@@ -1,0 +1,351 @@
+{
+ "day": 42,
+ "date": "2026-12-09",
+ "title": "TOEIC 每日練習 Day 42（2026-12-09）",
+ "summary": "最新成績仍是 Day 15 的 15/25，Day 16 之後還沒收到交卷。今天新加：be used to + V-ing、suggest + V-ing、as long as、the number of／a number of 主詞一致、介系詞 + whom、instead of + V-ing。複習 if 子句用現在式、since、Despite、look forward to + V-ing、whose。閱讀是尾牙晚宴電郵（instead of 陷阱、日期干擾、NOT 題），聽力是 Part 4 快遞改送留言。做完按「交卷」就會自動回傳成績",
+ "sections": [
+  {
+   "kind": "p5",
+   "heading": "Part 5 文法與字彙（建議 11 分鐘）",
+   "tip": "be used to + V-ing（習慣）vs used to + 原形（過去常常）。suggest、enjoy、avoid + V-ing。the number of + 複數名詞 → 單數動詞；a number of + 複數名詞 → 複數動詞。介系詞後指人用 whom。instead of、despite 接名詞或 V-ing；as long as、although 接子句。",
+   "qs": [
+    {
+     "n": 1,
+     "stem": "If the shipment ------- late, we will contact the customer immediately.",
+     "opts": [
+      "arrive",
+      "arrives",
+      "arrived",
+      "will arrive"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 主要子句 will contact ＝ 真實可能的未來。2. if 子句用現在式代替未來式，不用 will arrive。3. the shipment 單數，用 arrives。4. 選 B。"
+    },
+    {
+     "n": 2,
+     "stem": "Mr. Wang is used to ------- early in the morning.",
+     "opts": [
+      "work",
+      "working",
+      "worked",
+      "works"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. be used to ＝ 習慣於，這裡的 to 是介系詞。2. 介系詞後面接 V-ing。3. 對比：used to + 原形 ＝ 過去常常（Day 40 學過）。4. 選 B。"
+    },
+    {
+     "n": 3,
+     "stem": "The consultant suggested ------- the meeting to next week.",
+     "opts": [
+      "move",
+      "to move",
+      "moving",
+      "moved"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. suggest 後面接 V-ing，不接 to V。2. 同類：enjoy、finish、avoid、consider + V-ing。3. 選 C。"
+    },
+    {
+     "n": 4,
+     "stem": "You can borrow the projector ------- you return it by Friday.",
+     "opts": [
+      "as long as",
+      "in spite of",
+      "because of",
+      "instead of"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 空格後是完整子句 you return it。2. 要接子句的連接詞：as long as（只要）。3. in spite of、because of、instead of 都是介系詞片語，只能接名詞或 V-ing。4. 選 A。"
+    },
+    {
+     "n": 5,
+     "stem": "The number of visitors to the museum ------- increased this year.",
+     "opts": [
+      "have",
+      "has",
+      "are",
+      "were"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. the number of + 複數名詞 ＝ 「…的數量」，主詞是 number，單數。2. 單數配 has。3. 對比：a number of + 複數名詞 ＝ 許多，配複數動詞。4. 選 B。"
+    },
+    {
+     "n": 6,
+     "stem": "A number of employees ------- signed up for the training.",
+     "opts": [
+      "has",
+      "have",
+      "is",
+      "was"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. a number of ＝ many（許多）。2. 真正主詞是 employees，複數。3. 複數配 have。4. 選 B。"
+    },
+    {
+     "n": 7,
+     "stem": "Ms. Park is the person to ------- you should send your application.",
+     "opts": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 空格前有介系詞 to。2. 介系詞後面指「人」的關係代名詞用 whom。3. who 不能放在介系詞後；which 指物。4. 選 B。"
+    },
+    {
+     "n": 8,
+     "stem": "------- taking the bus, Ms. Lin decided to walk to the office.",
+     "opts": [
+      "Instead of",
+      "Although",
+      "Unless",
+      "Because"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 空格後是 V-ing（taking），不是子句。2. 介系詞片語 instead of（而不是）+ V-ing。3. Although、Unless、Because 是連接詞，要接子句。4. 選 A。"
+    },
+    {
+     "n": 9,
+     "stem": "The new branch has been open ------- last March.",
+     "opts": [
+      "for",
+      "since",
+      "during",
+      "ago"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 現在完成式 has been open 表持續到現在。2. last March 是時間起點，用 since。3. for 接一段時間（for three months）。4. 選 B。"
+    },
+    {
+     "n": 10,
+     "stem": "------- the heavy traffic, Mr. Chen arrived at the airport on time.",
+     "opts": [
+      "Although",
+      "Despite",
+      "Even if",
+      "Because"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. the heavy traffic 是名詞片語。2. 「儘管」接名詞用 Despite（＝ In spite of）。3. Although、Even if、Because 要接完整子句。4. 選 B。"
+    },
+    {
+     "n": 11,
+     "stem": "We look forward to ------- your feedback on the proposal.",
+     "opts": [
+      "receive",
+      "receiving",
+      "received",
+      "be received"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. look forward to 的 to 是介系詞。2. 介系詞後面接 V-ing。3. 選 B。"
+    },
+    {
+     "n": 12,
+     "stem": "The company ------- products won the design award will open a new store.",
+     "opts": [
+      "who",
+      "which",
+      "whose",
+      "what"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 空格後是名詞 products，再接動詞 won。2. 「公司的產品」表所有，用 whose + 名詞。3. 選 C。"
+    }
+   ]
+  },
+  {
+   "kind": "p7",
+   "heading": "Part 7 短篇閱讀（建議 9 分鐘）",
+   "tip": "先讀題目、圈關鍵字（purpose、Where、By when、NOT）。instead of 後面是「不會用」的選項。回覆截止日和活動日期不要搞混。NOT 題逐一對照原文刪除。",
+   "passage": [
+    "E-mail",
+    "From: Amy Tsai, Human Resources",
+    "To: All employees",
+    "Subject: Year-end dinner",
+    "Our annual year-end dinner will be held on Friday, December 18, at the Riverside Hotel. The dinner will begin at 6:30 P.M. Please note that this year the event will be held in the hotel's Garden Hall instead of the Main Ballroom.",
+    "Employees are welcome to bring one guest. To help us prepare enough seats and meals, please reply to this e-mail by Monday, December 14, and tell us whether you will attend.",
+    "A free shuttle bus will leave from the front of our office at 6:00 P.M. Awards for this year's outstanding employees will be presented after the meal."
+   ],
+   "qs": [
+    {
+     "n": 13,
+     "stem": "What is the main purpose of the e-mail?",
+     "opts": [
+      "To announce a company event",
+      "To introduce a new hotel",
+      "To explain a new HR policy",
+      "To ask for award nominations"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 第一句 Our annual year-end dinner will be held … 。2. 尾牙晚宴 ＝ company event。3. 頒獎只是活動內容之一（D 干擾）。4. 選 A。"
+    },
+    {
+     "n": 14,
+     "stem": "Where will the dinner take place?",
+     "opts": [
+      "In the Main Ballroom",
+      "In the Garden Hall",
+      "At the company office",
+      "At a riverside park"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. held in the hotel's Garden Hall instead of the Main Ballroom。2. instead of 後面是「不會用」的地方（陷阱）。3. 選 B。"
+    },
+    {
+     "n": 15,
+     "stem": "By when should employees respond?",
+     "opts": [
+      "December 14",
+      "December 18",
+      "6:00 P.M. on Friday",
+      "6:30 P.M. on Friday"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. please reply … by Monday, December 14。2. December 18 是晚宴日期（日期干擾）。3. 選 A。"
+    },
+    {
+     "n": 16,
+     "stem": "What is NOT mentioned about the event?",
+     "opts": [
+      "A shuttle bus will be provided.",
+      "Employees may bring a guest.",
+      "Awards will be given.",
+      "Employees must pay for their meals."
+     ],
+     "ans": 3,
+     "exp": "判斷步驟：1. NOT 題逐一刪除。2. free shuttle bus（A）、bring one guest（B）、Awards … presented（C）都有提到。3. 文中沒說要付餐費（shuttle 還是 free）。4. 選 D。"
+    }
+   ]
+  },
+  {
+   "kind": "part2",
+   "heading": "Part 2 聽力應答（建議 6 分鐘）",
+   "tip": "先聽第一個字（Would you mind／or／When／附加問句／Who／Why）。Would you mind 同意要回答 Not at all。Wh 問句和 A or B 問句不選 Yes。重複字、相近音（finished／Finland、training／train）通常是陷阱。",
+   "qs": [
+    {
+     "n": 17,
+     "stem": "Would you mind closing the window?",
+     "opts": [
+      "Not at all.",
+      "It's a nice view.",
+      "I closed the deal."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Would you mind…? ＝ 你介意…嗎。2. 同意要回答 Not at all（不介意）。3. B 講景色答非所問；C 用 closing／closed 重複字。",
+     "audio": "d42_17.mp3"
+    },
+    {
+     "n": 18,
+     "stem": "Is the meeting on Tuesday or Wednesday?",
+     "opts": [
+      "Yes, it is.",
+      "It's on Wednesday.",
+      "In Room 3."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. A or B 選擇疑問句，先刪 Yes。2. B 選出星期三。3. C 回答地點。",
+     "audio": "d42_18.mp3"
+    },
+    {
+     "n": 19,
+     "stem": "When will the new printer be delivered?",
+     "opts": [
+      "By the end of the week.",
+      "Next to the copier.",
+      "Yes, it prints in color."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. When 問時間。2. A 給時間。3. B 回答地點；C 用 printer／prints 重複字且用 Yes 回答 Wh 問句。",
+     "audio": "d42_19.mp3"
+    },
+    {
+     "n": 20,
+     "stem": "You've already finished the report, haven't you?",
+     "opts": [
+      "Yes, I sent it this morning.",
+      "A sports report.",
+      "She's from Finland."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 附加問句：確認報告做完了沒。2. A 肯定並補充已寄出。3. B 用 report 重複字；C 用 finished／Finland 相近音。",
+     "audio": "d42_20.mp3"
+    },
+    {
+     "n": 21,
+     "stem": "Who's going to lead the training session?",
+     "opts": [
+      "Ms. Kim will.",
+      "It's about safety.",
+      "I took the train."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Who 問人。2. A 給人名。3. B 回答主題；C 用 training／train 相近字。",
+     "audio": "d42_21.mp3"
+    },
+    {
+     "n": 22,
+     "stem": "Why was the flight delayed?",
+     "opts": [
+      "Because of the snowstorm.",
+      "Gate twelve.",
+      "About two hours."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Why 問原因。2. A 用 Because of 給原因。3. B 回答地點；C 回答時間長度（delayed 的聯想陷阱）。",
+     "audio": "d42_22.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "heading": "Part 4 快遞語音留言（建議 4 分鐘）",
+   "tip": "播放前先讀三題，圈 Why calling、When again、bring。打電話的目的通常在前兩句。注意兩個時間：改送時段（1–5 P.M.）和辦公室營業到幾點（8 P.M.）。",
+   "audio": "d42_S.mp3",
+   "script": [
+    "Speaker: Hello, this message is for Mr. David Wu. This is Linda from Fast Line Delivery. We tried to deliver your package this morning, but no one was at home.",
+    "Speaker: We can deliver it again tomorrow between one and five P.M. If that time doesn't work for you, you can pick up the package at our Main Street office, which is open until eight P.M.",
+    "Speaker: Please bring a photo ID when you pick it up. You can call us back at five five five, two zero one zero. Thank you."
+   ],
+   "qs": [
+    {
+     "n": 23,
+     "stem": "Why is the speaker calling?",
+     "opts": [
+      "To confirm an order",
+      "To report a missed delivery",
+      "To advertise a new service",
+      "To change an office address"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. We tried to deliver your package … but no one was at home。2. 送貨沒送成 ＝ missed delivery。3. 選 B。"
+    },
+    {
+     "n": 24,
+     "stem": "When can the package be delivered again?",
+     "opts": [
+      "This morning",
+      "Tomorrow afternoon",
+      "Tomorrow morning",
+      "Tonight at eight"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. deliver it again tomorrow between one and five P.M.。2. 下午一點到五點 ＝ afternoon。3. 八點是辦公室營業到幾點（時間干擾）。4. 選 B。"
+    },
+    {
+     "n": 25,
+     "stem": "What should the listener bring to the office?",
+     "opts": [
+      "A receipt",
+      "A credit card",
+      "A photo ID",
+      "A tracking number"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. Please bring a photo ID when you pick it up。2. 選 C。"
+    }
+   ]
+  }
+ ]
+}
