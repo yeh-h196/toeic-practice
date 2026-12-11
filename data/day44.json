@@ -239,14 +239,14 @@
     },
     {
      "n": 18,
-     "stem": "Would you like to sit by the window or near the door?",
+     "stem": "Should we meet in the morning or in the afternoon?",
      "opts": [
-      "Yes, I would.",
-      "Near the door, please.",
-      "The window is open."
+      "Yes, that works.",
+      "The afternoon is better for me.",
+      "In the conference room."
      ],
      "ans": 1,
-     "exp": "判斷步驟：1. A or B 選擇疑問句，先刪 Yes。2. B 選了 near the door。3. C 用 window 重複字。",
+     "exp": "判斷步驟：1. A or B 選擇疑問句，先刪 Yes。2. B 選了下午。3. C 回答地點。",
      "audio": "d44_18.mp3"
     },
     {
