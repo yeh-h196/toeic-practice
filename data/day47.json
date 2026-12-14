@@ -1,0 +1,353 @@
+{
+ "day": 47,
+ "date": "2026-12-14",
+ "title": "TOEIC 每日練習 Day 47（2026-12-14）",
+ "summary": "最新成績仍是 Day 15 的 15/25，Day 16 之後還沒收到交卷。今天新加 neither…nor、as soon as + 現在式、too…to、enough to、more quickly；老弱點再練 keep + 受詞 + 形容詞、comply with、if + 現在式、Despite、whose、be in charge of、by／until。閱讀是大樓電梯檢修公告（originally 舊日期、instead of 陷阱、NOT 題），聽力是 Part 3 訂會議室對話。做完按「交卷」就會自動回傳成績",
+ "sections": [
+  {
+   "kind": "p5",
+   "heading": "Part 5 文法與字彙（建議 11 分鐘）",
+   "tip": "新加：neither…nor、as soon as + 現在式、too…for 人 to V、形容詞 + enough to V、more quickly。老弱點再練：keep + 受詞 + 形容詞、comply with、if + 現在式、Despite 接名詞、whose + 名詞、be in charge of、by／until。",
+   "qs": [
+    {
+     "n": 1,
+     "stem": "Neither the manager ------- her assistant attended the meeting.",
+     "opts": [
+      "or",
+      "and",
+      "nor",
+      "but"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 看到前面有 Neither → neither A nor B ＝ 兩者都不。2. either 配 or；both 配 and。3. 選 C。"
+    },
+    {
+     "n": 2,
+     "stem": "Please call the front desk as soon as the guests -------.",
+     "opts": [
+      "arrive",
+      "will arrive",
+      "arrived",
+      "arriving"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. as soon as 是時間連接詞。2. 時間子句用現在式代替未來式（和 if 子句一樣）。3. will arrive 是常見陷阱。4. 選 A。"
+    },
+    {
+     "n": 3,
+     "stem": "The box was too heavy ------- one person to carry.",
+     "opts": [
+      "of",
+      "for",
+      "with",
+      "by"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 新句型 too + 形容詞 + for 人 + to V ＝ 對某人來說太…而不能…。2. 選 B。"
+    },
+    {
+     "n": 4,
+     "stem": "The meeting room is not large ------- to hold 50 people.",
+     "opts": [
+      "enough",
+      "too",
+      "very",
+      "so"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 新句型 形容詞 + enough + to V ＝ 夠…可以…。2. enough 放在形容詞後面。3. too、very、so 不能接 to V 放在這個位置。4. 選 A。"
+    },
+    {
+     "n": 5,
+     "stem": "Please keep the fire doors ------- at all times.",
+     "opts": [
+      "close",
+      "closely",
+      "closed",
+      "closing"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 老弱點：keep + 受詞 + 形容詞（補語）。2. 門是「被關上」的狀態 → closed。3. closely 是副詞（密切地），不能當補語。4. 選 C。"
+    },
+    {
+     "n": 6,
+     "stem": "All contractors are required to comply ------- the building's noise rules.",
+     "opts": [
+      "to",
+      "with",
+      "at",
+      "on"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 固定搭配 comply with ＝ 遵守。2. 選 B。"
+    },
+    {
+     "n": 7,
+     "stem": "If the weather ------- good tomorrow, the picnic will be held in the park.",
+     "opts": [
+      "is",
+      "will be",
+      "were",
+      "had been"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 主要子句 will be held → 真實條件句。2. if 子句用現在式，不用 will。3. 選 A。"
+    },
+    {
+     "n": 8,
+     "stem": "------- the delay, the project was completed within budget.",
+     "opts": [
+      "Although",
+      "Despite",
+      "Because",
+      "Even if"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. the delay 是名詞片語，沒有動詞。2. 「儘管」接名詞 → Despite。3. Although、Because、Even if 後面要接子句。4. 選 B。"
+    },
+    {
+     "n": 9,
+     "stem": "We hired a designer ------- work has won several awards.",
+     "opts": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 空格後是名詞 work，再接動詞 has won。2. 「設計師的作品」表所有 → whose + 名詞。3. 選 C。"
+    },
+    {
+     "n": 10,
+     "stem": "Ms. Kim will be in charge ------- the new marketing team.",
+     "opts": [
+      "for",
+      "of",
+      "on",
+      "with"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 固定搭配 be in charge of ＝ 負責…。2. 不要和 be responsible for 混在一起。3. 選 B。"
+    },
+    {
+     "n": 11,
+     "stem": "The sales report must be submitted ------- Friday at noon.",
+     "opts": [
+      "until",
+      "by",
+      "since",
+      "during"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. submitted 是一次完成的動作，表「最晚在…之前」→ by。2. until 用於持續的動作（stay open until 9）。3. 選 B。"
+    },
+    {
+     "n": 12,
+     "stem": "The new copier works ------- than the old one.",
+     "opts": [
+      "quick",
+      "quickly",
+      "more quickly",
+      "most quickly"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 修飾動詞 works 要用副詞。2. 後面有 than → 比較級。3. quickly 的比較級是 more quickly。4. 選 C。"
+    }
+   ]
+  },
+  {
+   "kind": "p7",
+   "heading": "Part 7 短篇閱讀（建議 9 分鐘）",
+   "tip": "先讀題目、圈關鍵字（purpose、begin、deliveries、NOT）。把 14、15、22、24 四個日期各代表什麼標出來。originally 後面是舊日期，instead of 後面是「不要用」的地方。",
+   "passage": [
+    "Notice",
+    "To: All tenants of Harbor Tower",
+    "From: Building Management Office",
+    "Date: December 14",
+    "Elevator B will be closed for safety inspection from Tuesday, December 22, to Thursday, December 24. The inspection was originally scheduled for December 15, but it was moved because the technicians were not available.",
+    "During the inspection, tenants should use Elevator A or the stairs. Deliveries must use the service elevator at the back of the building instead of the main entrance. The management office will extend its hours until 7 P.M. on those days to help with any problems.",
+    "We are sorry for the inconvenience. Please contact the management office at extension 210 with any questions."
+   ],
+   "qs": [
+    {
+     "n": 13,
+     "stem": "What is the purpose of the notice?",
+     "opts": [
+      "To announce a new elevator",
+      "To explain a temporary closure",
+      "To ask for tenant feedback",
+      "To introduce new technicians"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 第一句 Elevator B will be closed for safety inspection。2. 暫時停用 ＝ temporary closure。3. 選 B。"
+    },
+    {
+     "n": 14,
+     "stem": "When will the inspection begin?",
+     "opts": [
+      "December 14",
+      "December 15",
+      "December 22",
+      "December 24"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. from Tuesday, December 22, to Thursday, December 24 → 開始日 22。2. 15 是原本排定的日期（originally 陷阱），14 是公告日，24 是結束日。3. 選 C。"
+    },
+    {
+     "n": 15,
+     "stem": "According to the notice, how should deliveries enter the building?",
+     "opts": [
+      "Through the main entrance",
+      "By the service elevator",
+      "By Elevator B",
+      "Through the management office"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. Deliveries must use the service elevator at the back of the building instead of the main entrance。2. instead of 後面是「不要用」的地方（陷阱 A）。3. 選 B。"
+    },
+    {
+     "n": 16,
+     "stem": "What is NOT mentioned in the notice?",
+     "opts": [
+      "Tenants can use the stairs.",
+      "The office will stay open later.",
+      "The inspection was rescheduled.",
+      "Tenants will receive a discount on rent."
+     ],
+     "ans": 3,
+     "exp": "判斷步驟：1. NOT 題逐一刪去。2. A：use Elevator A or the stairs 有提到；B：extend its hours until 7 P.M. 有提到；C：originally scheduled…moved 有提到。3. 租金折扣沒提 → 選 D。"
+    }
+   ]
+  },
+  {
+   "kind": "part2",
+   "heading": "Part 2 聽力應答（建議 6 分鐘）",
+   "tip": "先抓第一個字（Could you／Where／or／Didn't／How long／Why don't you）。Wh 問句和 A or B 問句不選 Yes；Why don't you 是建議，不選 Because。重複字、同字根（send／sent、repair／repaired）通常是陷阱。",
+   "qs": [
+    {
+     "n": 17,
+     "stem": "Could you send me the updated price list?",
+     "opts": [
+      "Sure, I'll e-mail it right away.",
+      "The prices went up.",
+      "I sent it by mistake."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Could you…? 是請求。2. A 答應並說怎麼做。3. B 用 price 重複字；C 用 sent／send 同字根陷阱。",
+     "audio": "d47_17.mp3"
+    },
+    {
+     "n": 18,
+     "stem": "Where should I put these boxes?",
+     "opts": [
+      "About ten of them.",
+      "In the storage room, please.",
+      "Yes, they're heavy."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. Where 問地點。2. B 給地點。3. A 回答數量；C 用 Yes 回答 Wh 問句，先刪。",
+     "audio": "d47_18.mp3"
+    },
+    {
+     "n": 19,
+     "stem": "Is the meeting at two or at three?",
+     "opts": [
+      "It's been moved to four.",
+      "Yes, it is.",
+      "Two of my coworkers."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. A or B 選擇疑問，先刪 Yes。2. A 是「兩者都不是」的間接回答，TOEIC 常見正解。3. C 用 two 重複字。",
+     "audio": "d47_19.mp3"
+    },
+    {
+     "n": 20,
+     "stem": "Didn't you order more paper last week?",
+     "opts": [
+      "The paper is white.",
+      "Yes, it should arrive today.",
+      "A weekly order form."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 否定疑問句：確認有沒有訂。2. B 確認並補充到貨時間。3. A 用 paper 重複字；C 用 week／weekly 相近字。",
+     "audio": "d47_20.mp3"
+    },
+    {
+     "n": 21,
+     "stem": "How long will the repair take?",
+     "opts": [
+      "About two hours.",
+      "It's a long table.",
+      "He repaired it yesterday."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. How long 問多久。2. A 給一段時間。3. B 用 long（長的）一字多義陷阱；C 用 repair／repaired 同字根且時態不對。",
+     "audio": "d47_21.mp3"
+    },
+    {
+     "n": 22,
+     "stem": "Why don't you take a break?",
+     "opts": [
+      "Because it broke.",
+      "Thanks, I think I will.",
+      "At the break room."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. Why don't you…? 是建議，不是問原因。2. B 接受建議。3. A 用 Because 老陷阱，加上 break／broke 相近字；C 回答地點。",
+     "audio": "d47_22.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "heading": "Part 3 訂會議室對話（建議 4 分鐘）",
+   "tip": "播放前先讀三題，圈 trying to do、Why can't、do next。注意 morning／afternoon 的對比，以及 smaller 是在講哪一間。",
+   "audio": "d47_S.mp3",
+   "script": [
+    "Woman: Hi, Tom. I'm trying to reserve the large conference room for the client presentation on Thursday, but the system says it's already booked.",
+    "Man: Oh, the sales team is using it on Thursday morning. But I think it's free in the afternoon.",
+    "Woman: The client can only come in the morning, though. Is there another room with a projector?",
+    "Man: Room 6B on the sixth floor has one. It's smaller, but it can hold twelve people.",
+    "Woman: That should be enough. There are only eight of us. I'll book it now and send the details to the client."
+   ],
+   "qs": [
+    {
+     "n": 23,
+     "stem": "What is the woman trying to do?",
+     "opts": [
+      "Buy a projector",
+      "Reserve a room",
+      "Cancel a presentation",
+      "Hire a new client"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 第一句 I'm trying to reserve the large conference room。2. reserve ＝ book。3. 選 B。"
+    },
+    {
+     "n": 24,
+     "stem": "Why can't the woman use the large conference room?",
+     "opts": [
+      "It is being repaired.",
+      "It is too small.",
+      "It is booked by another team.",
+      "It has no projector."
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. the sales team is using it on Thursday morning。2. 被別的團隊訂走 → C。3. too small 是在講 6B（陷阱 B）。"
+    },
+    {
+     "n": 25,
+     "stem": "What will the woman most likely do next?",
+     "opts": [
+      "Book Room 6B",
+      "Call the sales team",
+      "Change the meeting to the afternoon",
+      "Buy a larger table"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 最後一句 I'll book it now，it ＝ Room 6B。2. 下午有空但客戶只能早上（C 陷阱）。3. 選 A。"
+    }
+   ]
+  }
+ ]
+}
