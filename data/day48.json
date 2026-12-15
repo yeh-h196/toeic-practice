@@ -1,0 +1,350 @@
+{
+ "day": 48,
+ "date": "2026-12-15",
+ "title": "TOEIC 每日練習 Day 48（2026-12-15）",
+ "summary": "最新成績仍是 Day 15 的 15/25，Day 16 之後還沒收到交卷。今天新加 be about to、whether…or not、as well as、each other、be accustomed to + V-ing；老弱點再練 keep + 受詞 + 形容詞、if + 現在式、In spite of、whose、comply with、until／by、much + 比較級。閱讀是人資部的電腦課程通知（first planned 舊地點、日期干擾、換句話說），聽力是 Part 4 超市廣播。做完按「交卷」就會自動回傳成績",
+ "sections": [
+  {
+   "kind": "p5",
+   "heading": "Part 5 文法與字彙（建議 11 分鐘）",
+   "tip": "新加：be about to + 原形、whether…or not、as well as、each other、be accustomed to + V-ing。老弱點再練：keep + 受詞 + 形容詞、if + 現在式、In spite of 接名詞、whose + 名詞、comply with、until／by、much + 比較級。",
+   "qs": [
+    {
+     "n": 1,
+     "stem": "The train is about ------- the station, so please hurry.",
+     "opts": [
+      "leave",
+      "to leave",
+      "leaving",
+      "left"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 新句型 be about to + 原形 ＝ 正要…。2. about 後面固定接 to V。3. 選 B。"
+    },
+    {
+     "n": 2,
+     "stem": "Please let me know ------- you can attend the workshop or not.",
+     "opts": [
+      "whether",
+      "unless",
+      "despite",
+      "because"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 句尾有 or not → whether…or not ＝ 是否。2. unless＝除非；despite 接名詞；because 表原因。3. 選 A。"
+    },
+    {
+     "n": 3,
+     "stem": "Mr. Lee speaks Japanese ------- well as Korean.",
+     "opts": [
+      "so",
+      "as",
+      "such",
+      "too"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 新片語 A as well as B ＝ 不但 B 也 A。2. 固定是 as well as。3. 選 B。"
+    },
+    {
+     "n": 4,
+     "stem": "The two departments have agreed to help ------- during the busy season.",
+     "opts": [
+      "each other",
+      "themselves",
+      "itself",
+      "other"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 兩個部門「互相」幫忙 → each other。2. themselves 是「自己」，意思不對。3. 選 A。"
+    },
+    {
+     "n": 5,
+     "stem": "After five years in Tokyo, Ms. Ito is accustomed to ------- on crowded trains.",
+     "opts": [
+      "ride",
+      "rode",
+      "riding",
+      "be ridden"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. be accustomed to ＝ be used to ＝ 習慣於，這裡的 to 是介系詞。2. 介系詞後接 V-ing。3. 和 look forward to + V-ing 同一類。4. 選 C。"
+    },
+    {
+     "n": 6,
+     "stem": "Visitors must keep their badges ------- at all times.",
+     "opts": [
+      "visible",
+      "visibly",
+      "visibility",
+      "vision"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 老弱點：keep + 受詞 + 形容詞（補語）。2. visible 是形容詞（看得見的）。3. visibly 是副詞，不能當補語。4. 選 A。"
+    },
+    {
+     "n": 7,
+     "stem": "If you ------- any questions, please call our help desk.",
+     "opts": [
+      "will have",
+      "have",
+      "had",
+      "having"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 主要子句是祈使句 please call → 真實條件句。2. if 子句用現在式，不用 will。3. 選 B。"
+    },
+    {
+     "n": 8,
+     "stem": "------- the heavy rain, the outdoor concert started on time.",
+     "opts": [
+      "Even though",
+      "In spite of",
+      "Because",
+      "Although"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. the heavy rain 是名詞片語，沒有動詞。2. 「儘管」接名詞 → In spite of（＝ Despite）。3. Even though、Although、Because 後面要接子句。4. 選 B。"
+    },
+    {
+     "n": 9,
+     "stem": "The customer ------- order was delayed will receive a gift card.",
+     "opts": [
+      "who",
+      "whose",
+      "whom",
+      "which"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 空格後是名詞 order，再接動詞 was delayed。2. 「顧客的訂單」表所有 → whose + 名詞。3. 選 B。"
+    },
+    {
+     "n": 10,
+     "stem": "All employees must comply ------- the new safety rules.",
+     "opts": [
+      "for",
+      "to",
+      "with",
+      "at"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 固定搭配 comply with ＝ 遵守。2. 選 C。"
+    },
+    {
+     "n": 11,
+     "stem": "The store will remain open ------- 10 P.M. during the holiday sale.",
+     "opts": [
+      "by",
+      "until",
+      "since",
+      "within"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. remain open 是持續的狀態 → until ＝ 一直到。2. by 用在一次完成的動作（submit by Friday）。3. 選 B。"
+    },
+    {
+     "n": 12,
+     "stem": "This year's sales were ------- higher than last year's.",
+     "opts": [
+      "very",
+      "much",
+      "most",
+      "more"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 後面有比較級 higher than。2. 修飾比較級用 much／far／even，不用 very。3. more higher 是重複比較級，錯。4. 選 B。"
+    }
+   ]
+  },
+  {
+   "kind": "p7",
+   "heading": "Part 7 短篇閱讀（建議 9 分鐘）",
+   "tip": "先讀題目、圈關鍵字（purpose、Where、deadline、asked to do）。把 15、23、28、January 各代表什麼標出來。first planned 後面是舊地點，instead of 後面是「不要做」的事。",
+   "passage": [
+    "E-mail",
+    "To: All staff",
+    "From: Rachel Moore, Human Resources",
+    "Date: December 15",
+    "Subject: Year-end computer skills workshop",
+    "Human Resources will hold a free workshop on spreadsheet skills on Monday, December 28, from 2 P.M. to 4 P.M. in Training Room 3. The workshop was first planned for Training Room 1, but that room is now being painted.",
+    "Because space is limited to 20 people, please sign up by Wednesday, December 23. You can register on the company intranet instead of sending an e-mail to me. Participants should bring their own laptops.",
+    "Light snacks will be provided. If you cannot attend, a video of the workshop will be posted online in January."
+   ],
+   "qs": [
+    {
+     "n": 13,
+     "stem": "What is the main purpose of the e-mail?",
+     "opts": [
+      "To announce a training event",
+      "To ask staff to paint a room",
+      "To introduce a new employee",
+      "To sell new laptops"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 第一句 will hold a free workshop。2. workshop ＝ training event（換句話說）。3. 選 A。"
+    },
+    {
+     "n": 14,
+     "stem": "Where will the workshop take place?",
+     "opts": [
+      "Training Room 1",
+      "Training Room 3",
+      "The Human Resources office",
+      "Online only"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. in Training Room 3。2. Room 1 是原本計畫的地點（first planned 陷阱，正在油漆）。3. 選 B。"
+    },
+    {
+     "n": 15,
+     "stem": "What is the deadline to register?",
+     "opts": [
+      "December 15",
+      "December 23",
+      "December 28",
+      "In January"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. sign up by Wednesday, December 23。2. 15 是發信日，28 是上課日，January 是影片上線時間。3. 選 B。"
+    },
+    {
+     "n": 16,
+     "stem": "What are participants asked to do?",
+     "opts": [
+      "Send an e-mail to Ms. Moore",
+      "Bring their own computers",
+      "Bring snacks",
+      "Watch a video before the workshop"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. Participants should bring their own laptops。2. laptops ＝ computers（換句話說）。3. A 是 instead of 後面「不要做」的事；snacks 是公司提供。4. 選 B。"
+    }
+   ]
+  },
+  {
+   "kind": "part2",
+   "heading": "Part 2 聽力應答（建議 6 分鐘）",
+   "tip": "先抓第一個字（When／or／Who／Haven't／Can you／Why）。Wh 問句和 A or B 問句不選 Yes。相似音（training／raining）和同字根（move／moved、report／reported）通常是陷阱。",
+   "qs": [
+    {
+     "n": 17,
+     "stem": "When does the new manager start?",
+     "opts": [
+      "Next Monday.",
+      "At the main office.",
+      "Yes, she did."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. When 問時間。2. A 給時間。3. B 回答地點；C 用 Yes 回答 Wh 問句，先刪。",
+     "audio": "d48_17.mp3"
+    },
+    {
+     "n": 18,
+     "stem": "Would you like tea or coffee?",
+     "opts": [
+      "Yes, please.",
+      "Just water, thanks.",
+      "The coffee shop is closed."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. A or B 選擇疑問，先刪 Yes。2. B「都不要，給我水」是 TOEIC 常見的間接回答。3. C 用 coffee 重複字。",
+     "audio": "d48_18.mp3"
+    },
+    {
+     "n": 19,
+     "stem": "Who's going to lead the training session?",
+     "opts": [
+      "Mr. Park from Sales.",
+      "It's raining outside.",
+      "On the third floor."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Who 問人。2. A 給人名＋部門。3. B 用 training／raining 相似音陷阱；C 回答地點。",
+     "audio": "d48_19.mp3"
+    },
+    {
+     "n": 20,
+     "stem": "Haven't you finished the budget report yet?",
+     "opts": [
+      "The budget is too small.",
+      "I'm almost done.",
+      "He reported it yesterday."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 否定疑問句：問完成了沒。2. B 間接回答「快好了」。3. A 用 budget 重複字；C 用 report／reported 同字根。",
+     "audio": "d48_20.mp3"
+    },
+    {
+     "n": 21,
+     "stem": "Can you help me move this desk?",
+     "opts": [
+      "Sure, where should it go?",
+      "It's a new desk.",
+      "They moved last year."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Can you…? 是請求。2. A 答應並追問。3. B 用 desk 重複字；C 用 move／moved 同字根陷阱。",
+     "audio": "d48_21.mp3"
+    },
+    {
+     "n": 22,
+     "stem": "Why was the flight delayed?",
+     "opts": [
+      "Because of the snow.",
+      "Gate 12.",
+      "Yes, it was."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Why 問原因（真的在問原因，不是建議）。2. A 用 Because of 給原因。3. B 回答地點；C 用 Yes 回答 Wh 問句。",
+     "audio": "d48_22.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "heading": "Part 4 超市廣播（建議 4 分鐘）",
+   "tip": "播放前先讀三題，圈 on sale、What time、park。注意 usually…but this evening 的對比，以及 instead 前後哪個停車場能用。",
+   "audio": "d48_S.mp3",
+   "script": [
+    "Woman: Attention, shoppers. Thank you for visiting Green Valley Market. Today only, all fresh fruit is twenty percent off. Our bakery section usually closes at six, but this evening it will stay open until eight. Also, please note that the parking lot near the main entrance is being repaired, so please use the parking area behind the store instead. If you need help carrying your groceries, ask any staff member wearing a red apron."
+   ],
+   "qs": [
+    {
+     "n": 23,
+     "stem": "What is on sale today?",
+     "opts": [
+      "Bread",
+      "Fresh fruit",
+      "Vegetables",
+      "Parking passes"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. all fresh fruit is twenty percent off。2. bakery 是講營業時間延長，不是特價（陷阱 A）。3. 選 B。"
+    },
+    {
+     "n": 24,
+     "stem": "What time will the bakery close this evening?",
+     "opts": [
+      "At six",
+      "At seven",
+      "At eight",
+      "At nine"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. usually closes at six（平常）, but this evening … until eight。2. usually 後面是平常時間（陷阱 A），but 後面才是今天。3. 選 C。"
+    },
+    {
+     "n": 25,
+     "stem": "Where are shoppers asked to park?",
+     "opts": [
+      "Near the main entrance",
+      "On the street",
+      "Behind the store",
+      "At a nearby bank"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. use the parking area behind the store instead。2. 入口旁的停車場在維修（陷阱 A）。3. 選 C。"
+    }
+   ]
+  }
+ ]
+}
