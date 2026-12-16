@@ -1,0 +1,350 @@
+{
+ "day": 49,
+ "date": "2026-12-16",
+ "title": "TOEIC 每日練習 Day 49（2026-12-16）",
+ "summary": "最新成績仍是 Day 15 的 15/25，Day 16 之後還沒收到交卷。今天新加 so that、had better、used to + 原形（對比 be used to + V-ing）、be supposed to、otherwise；老弱點再練 make + 受詞 + 形容詞、if + 現在式、Despite、whose、comply with、by／until、much + 比較級。閱讀是園區接駁車時刻變更公告（instead of 舊班距、關閉的站牌、NOT 題），聽力是 Part 3 辦公椅延遲到貨對話。做完按「交卷」就會自動回傳成績",
+ "sections": [
+  {
+   "kind": "p5",
+   "heading": "Part 5 文法與字彙（建議 11 分鐘）",
+   "tip": "新加：so that + 子句、had better + 原形、used to + 原形（和 be used to + V-ing 分清楚）、be supposed to、otherwise。老弱點再練：make + 受詞 + 形容詞、if + 現在式、Despite 接名詞、whose + 名詞、comply with、by／until、much + 比較級。",
+   "qs": [
+    {
+     "n": 1,
+     "stem": "The meeting was moved to Friday so ------- more managers could attend.",
+     "opts": [
+      "that",
+      "what",
+      "which",
+      "because"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 新句型 so that + 子句 ＝ 為了能夠…。2. 後面 more managers could attend 是完整子句，表目的。3. 選 A。"
+    },
+    {
+     "n": 2,
+     "stem": "You had better ------- your password before the system update.",
+     "opts": [
+      "change",
+      "to change",
+      "changing",
+      "changed"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 新句型 had better + 原形 ＝ 最好…。2. 和 would rather 一樣，後面直接接原形動詞。3. 選 A。"
+    },
+    {
+     "n": 3,
+     "stem": "Mr. Chen used to ------- in the accounting department.",
+     "opts": [
+      "work",
+      "working",
+      "worked",
+      "works"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. used to + 原形 ＝ 過去常常／以前是。2. 小心：be used to + V-ing 才是「習慣於」。3. 這裡沒有 be，所以接原形。4. 選 A。"
+    },
+    {
+     "n": 4,
+     "stem": "The new printers are supposed ------- next Tuesday.",
+     "opts": [
+      "arrive",
+      "arriving",
+      "to arrive",
+      "arrived"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 新片語 be supposed to + 原形 ＝ 預定要…。2. supposed 後面固定接 to V。3. 選 C。"
+    },
+    {
+     "n": 5,
+     "stem": "Please save your files often; -------, you may lose your work.",
+     "opts": [
+      "otherwise",
+      "however",
+      "therefore",
+      "moreover"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 前句「常存檔」，後句「可能失去資料」→「否則」。2. otherwise ＝ 否則；however＝然而；therefore＝因此；moreover＝此外。3. 選 A。"
+    },
+    {
+     "n": 6,
+     "stem": "The new design makes the website ------- to use.",
+     "opts": [
+      "easy",
+      "easily",
+      "ease",
+      "easiness"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 老弱點：make + 受詞 + 形容詞（補語）。2. easy 是形容詞。3. easily 是副詞，不能當補語。4. 選 A。"
+    },
+    {
+     "n": 7,
+     "stem": "If the package ------- before noon, we will call you.",
+     "opts": [
+      "will arrive",
+      "arrives",
+      "arrived",
+      "arriving"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 主要子句 we will call → 真實條件句。2. if 子句用現在式，主詞 package 單數 → arrives。3. 選 B。"
+    },
+    {
+     "n": 8,
+     "stem": "------- the high price, the new phone sold out in one day.",
+     "opts": [
+      "Although",
+      "Despite",
+      "Because",
+      "Even if"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. the high price 是名詞片語，沒有動詞。2. 「儘管」接名詞 → Despite（＝ In spite of）。3. Although、Even if、Because 後面要接子句。4. 選 B。"
+    },
+    {
+     "n": 9,
+     "stem": "We need a supplier ------- products meet our safety standards.",
+     "opts": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. 空格後是名詞 products，再接動詞 meet。2. 「供應商的產品」表所有 → whose + 名詞。3. 選 C。"
+    },
+    {
+     "n": 10,
+     "stem": "All visitors are required to comply ------- the building's security policy.",
+     "opts": [
+      "with",
+      "to",
+      "by",
+      "on"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 固定搭配 comply with ＝ 遵守。2. 選 A。"
+    },
+    {
+     "n": 11,
+     "stem": "Please return the signed contract ------- Friday at the latest.",
+     "opts": [
+      "until",
+      "by",
+      "since",
+      "during"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. return 是一次完成的動作，加上 at the latest（最晚）→ by ＝ 在…之前。2. until 用在持續狀態（stay open until 9）。3. 選 B。"
+    },
+    {
+     "n": 12,
+     "stem": "The new software is ------- faster than the old version.",
+     "opts": [
+      "very",
+      "much",
+      "many",
+      "most"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 後面有比較級 faster than。2. 修飾比較級用 much／far／even，不用 very。3. many 修飾可數名詞。4. 選 B。"
+    }
+   ]
+  },
+  {
+   "kind": "p7",
+   "heading": "Part 7 短篇閱讀（建議 9 分鐘）",
+   "tip": "先讀題目、圈關鍵字（mainly about、How often、Where、NOT）。instead of 後面是舊的做法；closed 的地點不是答案。NOT 題逐一刪去文中有的。",
+   "passage": [
+    "Notice",
+    "Westfield Business Park — Shuttle Bus Schedule Change",
+    "Starting Monday, January 4, the free shuttle bus between Westfield Station and the business park will run every 15 minutes instead of every 30 minutes during the morning rush (7:30 A.M. to 9:30 A.M.).",
+    "The bus stop in front of Building A will be closed for construction until the end of January. During this time, buses will stop at the side entrance of Building C. The evening schedule will not change.",
+    "Riders must show their employee ID card when getting on the bus. A printed timetable is available at each building's front desk, or you can check bus times on the Westfield mobile app."
+   ],
+   "qs": [
+    {
+     "n": 13,
+     "stem": "What is the notice mainly about?",
+     "opts": [
+      "Changes to a transportation service",
+      "The opening of a new train station",
+      "A new employee ID card",
+      "Construction of a new building"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. 標題 Shuttle Bus Schedule Change。2. shuttle bus ＝ transportation service（換句話說）。3. 選 A。"
+    },
+    {
+     "n": 14,
+     "stem": "How often will the bus run in the morning starting January 4?",
+     "opts": [
+      "Every 10 minutes",
+      "Every 15 minutes",
+      "Every 30 minutes",
+      "Every hour"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. every 15 minutes instead of every 30 minutes。2. instead of 後面是舊的班距（陷阱 C）。3. 選 B。"
+    },
+    {
+     "n": 15,
+     "stem": "Where will buses stop during January?",
+     "opts": [
+      "In front of Building A",
+      "At the side entrance of Building C",
+      "At the front desk",
+      "Inside Westfield Station"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. Building A 的站牌施工關閉，buses will stop at the side entrance of Building C。2. A 是關閉的舊站（陷阱）。3. 選 B。"
+    },
+    {
+     "n": 16,
+     "stem": "What is NOT mentioned as a way to get bus times?",
+     "opts": [
+      "A printed timetable",
+      "A mobile app",
+      "A front desk",
+      "A telephone hotline"
+     ],
+     "ans": 3,
+     "exp": "判斷步驟：1. NOT 題：逐一刪去文中有的。2. printed timetable、front desk、mobile app 都有提到。3. 文中沒有電話專線。4. 選 D。"
+    }
+   ]
+  },
+  {
+   "kind": "part2",
+   "heading": "Part 2 聽力應答（建議 6 分鐘）",
+   "tip": "先抓第一個字（Where／or／Who／Isn't／Why don't we／How long）。Wh 問句和 A or B 問句不選 Yes。Why don't we 是提議，不要選 Because。相似音（order／door、break／broken）通常是陷阱。",
+   "qs": [
+    {
+     "n": 17,
+     "stem": "Where should I put these boxes?",
+     "opts": [
+      "In the storage room.",
+      "Yes, I'll put them.",
+      "Last Friday."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Where 問地點。2. A 給地點。3. B 用 Yes 回答 Wh 問句且重複 put；C 回答時間。",
+     "audio": "d49_17.mp3"
+    },
+    {
+     "n": 18,
+     "stem": "Do you want to eat out or order in tonight?",
+     "opts": [
+      "Yes, I do.",
+      "Let's order pizza.",
+      "The door is open."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. A or B 選擇疑問，先刪 Yes。2. B 選了 order in（叫外送）。3. C 用 order／door 相似音陷阱。",
+     "audio": "d49_18.mp3"
+    },
+    {
+     "n": 19,
+     "stem": "Who's responsible for the new client account?",
+     "opts": [
+      "Ms. Rivera, I think.",
+      "It's a new account.",
+      "Responsible pricing."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. Who 問人。2. A 給人名。3. B 重複 new account；C 重複 responsible。",
+     "audio": "d49_19.mp3"
+    },
+    {
+     "n": 20,
+     "stem": "Isn't the copy machine working again?",
+     "opts": [
+      "Two copies, please.",
+      "Someone is fixing it now.",
+      "He works downtown."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 否定疑問句：問影印機是不是又壞了。2. B 間接回答「有人正在修」。3. A 重複 copy；C 用 working／works 同字根陷阱。",
+     "audio": "d49_20.mp3"
+    },
+    {
+     "n": 21,
+     "stem": "Why don't we take a short break?",
+     "opts": [
+      "Because it's broken.",
+      "Good idea.",
+      "For ten days."
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. Why don't we…? 是提議，不是問原因。2. B 接受提議。3. A 用 Because 和 break／broken 相似音，兩個陷阱。",
+     "audio": "d49_21.mp3"
+    },
+    {
+     "n": 22,
+     "stem": "How long will the renovation take?",
+     "opts": [
+      "About three weeks.",
+      "It's very long.",
+      "In the lobby."
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. How long 問多久。2. A 給一段時間。3. B 重複 long；C 回答地點。",
+     "audio": "d49_22.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "heading": "Part 3 辦公椅延遲到貨對話（建議 4 分鐘）",
+   "tip": "播放前先讀三題，圈 problem、When、next。注意三個日期：原定 Wednesday、延到 Monday、新人 Thursday 報到。下一步題聽最後的 I'll…。",
+   "audio": "d49_S.mp3",
+   "script": [
+    "Man: Hi, Linda. The supplier just called. The office chairs we ordered won't arrive on Wednesday as planned. They're now supposed to arrive next Monday.",
+    "Woman: Oh, that's a problem. The new employees start on Thursday, and they'll need somewhere to sit.",
+    "Man: I know. We could borrow some chairs from the meeting room on the second floor until the new ones come.",
+    "Woman: Good idea. I'll e-mail the facilities team now and ask them to move six chairs to our office by Wednesday afternoon."
+   ],
+   "qs": [
+    {
+     "n": 23,
+     "stem": "What problem does the man mention?",
+     "opts": [
+      "A delivery has been delayed",
+      "A meeting room is too small",
+      "An employee is sick",
+      "An order was too expensive"
+     ],
+     "ans": 0,
+     "exp": "判斷步驟：1. The office chairs … won't arrive on Wednesday as planned。2. 原定到貨延後 ＝ delivery delayed（換句話說）。3. 選 A。"
+    },
+    {
+     "n": 24,
+     "stem": "When will the new employees start?",
+     "opts": [
+      "On Monday",
+      "On Wednesday",
+      "On Thursday",
+      "On Friday"
+     ],
+     "ans": 2,
+     "exp": "判斷步驟：1. The new employees start on Thursday。2. Wednesday 是原定到貨日，Monday 是新到貨日（日期干擾）。3. 選 C。"
+    },
+    {
+     "n": 25,
+     "stem": "What will the woman most likely do next?",
+     "opts": [
+      "Call the supplier",
+      "Send an e-mail",
+      "Buy new chairs",
+      "Cancel the order"
+     ],
+     "ans": 1,
+     "exp": "判斷步驟：1. 最後一句 I'll e-mail the facilities team now。2. 下一步題看最後的 I'll…。3. 選 B。"
+    }
+   ]
+  }
+ ]
+}
